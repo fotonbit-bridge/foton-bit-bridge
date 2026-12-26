@@ -3,7 +3,7 @@
   "foundryId": "FTB-FNDRY-E89FC1629016",
   "appSlug": "foton_bit_foundry",
   "appName": "Foton Bit Foundry",
-  "updatedAt": "2026-12-26T05:11:11.165Z",
+  "updatedAt": "2026-12-26T05:12:21.539Z",
   "chips": [
     {
       "id": "chip_f275c359f7",
@@ -69,7 +69,7 @@
       "id": "chip_e9b85ad0c3",
       "pngFileName": "e2_s1_regras_auditoria_chip_e9b85ad0c3.png",
       "pngUrl": "https://raw.githubusercontent.com/fotonbit-bridge/foton-bit-bridge/main/foton_bit_foundry/cartridges/e2_s1_regras_auditoria_chip_e9b85ad0c3.png",
-      "chipName": "Foundry E2-S1 · Regras Ledger Consolidada & Dissipação Zero-Bloat",
+      "chipName": "Foundry E2-S1 · Regras de Auditoria & Blueprints de Restauração",
       "stationIndex": 2,
       "stationName": "Estação 2 · Cofre & Distribuição",
       "slotIndex": 1,
@@ -77,14 +77,14 @@
       "protectionMode": "INTERNAL_LOCKED",
       "actuation": "CONJUNTO",
       "kitTag": "KIT_FOUNDRY_VAULT",
-      "version": 3,
-      "sha256": "2c8a37166621a970b4a7694291269536f33f68286868a81c3ff0e5caf1d0f94c"
+      "version": 4,
+      "sha256": "2e093b85fa4de015413e8d3185cada64e19207afaca0753bce40321884494c98"
     },
     {
       "id": "chip_d8e6364e77",
       "pngFileName": "e2_s2_motor_ponte_reconstrucao_chip_d8e6364e77.png",
       "pngUrl": "https://raw.githubusercontent.com/fotonbit-bridge/foton-bit-bridge/main/foton_bit_foundry/cartridges/e2_s2_motor_ponte_reconstrucao_chip_d8e6364e77.png",
-      "chipName": "Foundry E2-S2 · Motor de Integridade da Ponte & Auditoria",
+      "chipName": "Foundry E2-S2 · Motor Ponte GitHub CDN & Compilador .md",
       "stationIndex": 2,
       "stationName": "Estação 2 · Cofre & Distribuição",
       "slotIndex": 2,
@@ -92,8 +92,8 @@
       "protectionMode": "INTERNAL_LOCKED",
       "actuation": "CONJUNTO",
       "kitTag": "KIT_FOUNDRY_VAULT",
-      "version": 3,
-      "sha256": "7a853dd224ff088f2848467bf4c28aad97fd5997f99d054968ba5b32c34300c9"
+      "version": 4,
+      "sha256": "34f05a1bea86b81e54701db14b7b3cd6e2cf14c6d055855267d53e5e850b482d"
     },
     {
       "id": "chip_3a8a8f132a",
@@ -191,7 +191,7 @@
       "id": "chip_e9b85ad0c3",
       "pngFileName": "e2_s1_regras_auditoria_chip_e9b85ad0c3.png",
       "pngUrl": "https://raw.githubusercontent.com/fotonbit-bridge/foton-bit-bridge/main/foton_bit_foundry/cartridges/e2_s1_regras_auditoria_chip_e9b85ad0c3.png",
-      "chipName": "Foundry E2-S1 · Regras Ledger Consolidada & Dissipação Zero-Bloat",
+      "chipName": "Foundry E2-S1 · Regras de Auditoria & Blueprints de Restauração",
       "stationIndex": 2,
       "stationName": "Estação 2 · Cofre & Distribuição",
       "slotIndex": 1,
@@ -199,14 +199,14 @@
       "protectionMode": "INTERNAL_LOCKED",
       "actuation": "CONJUNTO",
       "kitTag": "KIT_FOUNDRY_VAULT",
-      "version": 3,
-      "sha256": "2c8a37166621a970b4a7694291269536f33f68286868a81c3ff0e5caf1d0f94c"
+      "version": 4,
+      "sha256": "2e093b85fa4de015413e8d3185cada64e19207afaca0753bce40321884494c98"
     },
     {
       "id": "chip_d8e6364e77",
       "pngFileName": "e2_s2_motor_ponte_reconstrucao_chip_d8e6364e77.png",
       "pngUrl": "https://raw.githubusercontent.com/fotonbit-bridge/foton-bit-bridge/main/foton_bit_foundry/cartridges/e2_s2_motor_ponte_reconstrucao_chip_d8e6364e77.png",
-      "chipName": "Foundry E2-S2 · Motor de Integridade da Ponte & Auditoria",
+      "chipName": "Foundry E2-S2 · Motor Ponte GitHub CDN & Compilador .md",
       "stationIndex": 2,
       "stationName": "Estação 2 · Cofre & Distribuição",
       "slotIndex": 2,
@@ -214,8 +214,8 @@
       "protectionMode": "INTERNAL_LOCKED",
       "actuation": "CONJUNTO",
       "kitTag": "KIT_FOUNDRY_VAULT",
-      "version": 3,
-      "sha256": "7a853dd224ff088f2848467bf4c28aad97fd5997f99d054968ba5b32c34300c9"
+      "version": 4,
+      "sha256": "34f05a1bea86b81e54701db14b7b3cd6e2cf14c6d055855267d53e5e850b482d"
     },
     {
       "id": "chip_3a8a8f132a",
