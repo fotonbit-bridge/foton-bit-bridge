@@ -3,7 +3,7 @@
   "foundryId": "FTB-FNDRY-E89FC1629016",
   "appSlug": "foton_bit_foundry",
   "appName": "Foton Bit Foundry",
-  "updatedAt": "2026-12-26T03:17:25.530Z",
+  "updatedAt": "2026-12-26T03:19:34.172Z",
   "chips": [
     {
       "id": "chip_f275c359f7",
@@ -24,31 +24,31 @@
       "id": "chip_36e11dded9",
       "pngFileName": "e1_s2_motor_qr_led_cripto_chip_36e11dded9.png",
       "pngUrl": "https://raw.githubusercontent.com/fotonbit-bridge/foton-bit-bridge/main/foton_bit_foundry/cartridges/e1_s2_motor_qr_led_cripto_chip_36e11dded9.png",
-      "chipName": "Motor QR Code LED · Cripto ECDSA & Chunk ftbC",
+      "chipName": "Genesis S2 · Motor de Integridade & Métricas da Forja",
       "stationIndex": 1,
       "stationName": "Estação 1 · Engenharia & Emissão",
       "slotIndex": 2,
       "slotName": "S2 · Motor QR LED & Cripto",
       "protectionMode": "INTERNAL_LOCKED",
       "actuation": "CONJUNTO",
-      "kitTag": "KIT_FOUNDRY_CORE",
-      "version": 1,
-      "sha256": "1f30457c5fc0a1a5e1120d252e84db3d9fb7cc2d0517bcbd648e2dfe8bcd64f6"
+      "kitTag": "KIT_FOUNDRY_GENESIS",
+      "version": 2,
+      "sha256": "966d06c2b4014da7366a4e9d6343e7c230135b28e25c0a5332749b98c9408a82"
     },
     {
       "id": "chip_2e5e317a3d",
       "pngFileName": "e1_s3_ingestao_intercambio_chip_2e5e317a3d.png",
       "pngUrl": "https://raw.githubusercontent.com/fotonbit-bridge/foton-bit-bridge/main/foton_bit_foundry/cartridges/e1_s3_ingestao_intercambio_chip_2e5e317a3d.png",
-      "chipName": "Intercâmbio Descentralizado · Exportar & Importar Apps",
+      "chipName": "Genesis S3 · Forja de Projetos & Emissão de Cartuchos",
       "stationIndex": 1,
       "stationName": "Estação 1 · Engenharia & Emissão",
       "slotIndex": 3,
       "slotName": "S3 · Ingestão & Intercâmbio",
       "protectionMode": "INTERNAL_LOCKED",
       "actuation": "CONJUNTO",
-      "kitTag": "KIT_FOUNDRY_CORE",
-      "version": 1,
-      "sha256": "8bb076656cf1e4af39b88d6a6192af4d9a492970a0e6d78590f36126f2529493"
+      "kitTag": "KIT_FOUNDRY_GENESIS",
+      "version": 2,
+      "sha256": "b16719a13b98c7b2ed8ad4786f1a7939448f669b54e7c7f7bc0a685845692cb4"
     },
     {
       "id": "chip_138a7b3d08",
@@ -146,31 +146,31 @@
       "id": "chip_36e11dded9",
       "pngFileName": "e1_s2_motor_qr_led_cripto_chip_36e11dded9.png",
       "pngUrl": "https://raw.githubusercontent.com/fotonbit-bridge/foton-bit-bridge/main/foton_bit_foundry/cartridges/e1_s2_motor_qr_led_cripto_chip_36e11dded9.png",
-      "chipName": "Motor QR Code LED · Cripto ECDSA & Chunk ftbC",
+      "chipName": "Genesis S2 · Motor de Integridade & Métricas da Forja",
       "stationIndex": 1,
       "stationName": "Estação 1 · Engenharia & Emissão",
       "slotIndex": 2,
       "slotName": "S2 · Motor QR LED & Cripto",
       "protectionMode": "INTERNAL_LOCKED",
       "actuation": "CONJUNTO",
-      "kitTag": "KIT_FOUNDRY_CORE",
-      "version": 1,
-      "sha256": "1f30457c5fc0a1a5e1120d252e84db3d9fb7cc2d0517bcbd648e2dfe8bcd64f6"
+      "kitTag": "KIT_FOUNDRY_GENESIS",
+      "version": 2,
+      "sha256": "966d06c2b4014da7366a4e9d6343e7c230135b28e25c0a5332749b98c9408a82"
     },
     {
       "id": "chip_2e5e317a3d",
       "pngFileName": "e1_s3_ingestao_intercambio_chip_2e5e317a3d.png",
       "pngUrl": "https://raw.githubusercontent.com/fotonbit-bridge/foton-bit-bridge/main/foton_bit_foundry/cartridges/e1_s3_ingestao_intercambio_chip_2e5e317a3d.png",
-      "chipName": "Intercâmbio Descentralizado · Exportar & Importar Apps",
+      "chipName": "Genesis S3 · Forja de Projetos & Emissão de Cartuchos",
       "stationIndex": 1,
       "stationName": "Estação 1 · Engenharia & Emissão",
       "slotIndex": 3,
       "slotName": "S3 · Ingestão & Intercâmbio",
       "protectionMode": "INTERNAL_LOCKED",
       "actuation": "CONJUNTO",
-      "kitTag": "KIT_FOUNDRY_CORE",
-      "version": 1,
-      "sha256": "8bb076656cf1e4af39b88d6a6192af4d9a492970a0e6d78590f36126f2529493"
+      "kitTag": "KIT_FOUNDRY_GENESIS",
+      "version": 2,
+      "sha256": "b16719a13b98c7b2ed8ad4786f1a7939448f669b54e7c7f7bc0a685845692cb4"
     },
     {
       "id": "chip_138a7b3d08",
