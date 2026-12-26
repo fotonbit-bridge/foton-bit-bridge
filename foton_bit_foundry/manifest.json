@@ -3,7 +3,7 @@
   "foundryId": "FTB-FNDRY-E89FC1629016",
   "appSlug": "foton_bit_foundry",
   "appName": "Foton Bit Foundry",
-  "updatedAt": "2026-12-26T04:40:31.789Z",
+  "updatedAt": "2026-12-26T04:41:38.724Z",
   "chips": [
     {
       "id": "chip_f275c359f7",
@@ -77,8 +77,8 @@
       "protectionMode": "INTERNAL_LOCKED",
       "actuation": "CONJUNTO",
       "kitTag": "KIT_FOUNDRY_VAULT",
-      "version": 2,
-      "sha256": "26b127cae802010882b888e2242bd9d537fc6021c8493c4e0bdbc37d983ee48f"
+      "version": 3,
+      "sha256": "2c8a37166621a970b4a7694291269536f33f68286868a81c3ff0e5caf1d0f94c"
     },
     {
       "id": "chip_d8e6364e77",
@@ -92,8 +92,8 @@
       "protectionMode": "INTERNAL_LOCKED",
       "actuation": "CONJUNTO",
       "kitTag": "KIT_FOUNDRY_VAULT",
-      "version": 2,
-      "sha256": "9b7fda42d7a2f4a243070bbd32605f2ee2d2cb98513fcb284fba2a07133fe89d"
+      "version": 3,
+      "sha256": "7a853dd224ff088f2848467bf4c28aad97fd5997f99d054968ba5b32c34300c9"
     },
     {
       "id": "chip_3a8a8f132a",
@@ -107,8 +107,8 @@
       "protectionMode": "INTERNAL_LOCKED",
       "actuation": "CONJUNTO",
       "kitTag": "KIT_FOUNDRY_VAULT",
-      "version": 2,
-      "sha256": "87c7fb020e59461790713f51857f6f6d66553503cb16e152f90d5e9d8cf42d53"
+      "version": 3,
+      "sha256": "3de905fe02f426755d176d65dca0c67ec985de947e15392abc59062e2d360da1"
     },
     {
       "id": "chip_7b2368a39f",
@@ -122,8 +122,8 @@
       "protectionMode": "INTERNAL_LOCKED",
       "actuation": "CONJUNTO",
       "kitTag": "KIT_FOUNDRY_VAULT",
-      "version": 3,
-      "sha256": "64296f4620508b0827bc3e79a0cdf9f7abe4ead3ef1f0aa40d60d8480ebc7ece"
+      "version": 4,
+      "sha256": "893ac335b23a92723d51e9bcd58bd2466f4a6401318fe6c0fad367a2aed50e70"
     }
   ],
   "publishedChips": [
@@ -199,8 +199,8 @@
       "protectionMode": "INTERNAL_LOCKED",
       "actuation": "CONJUNTO",
       "kitTag": "KIT_FOUNDRY_VAULT",
-      "version": 2,
-      "sha256": "26b127cae802010882b888e2242bd9d537fc6021c8493c4e0bdbc37d983ee48f"
+      "version": 3,
+      "sha256": "2c8a37166621a970b4a7694291269536f33f68286868a81c3ff0e5caf1d0f94c"
     },
     {
       "id": "chip_d8e6364e77",
@@ -214,8 +214,8 @@
       "protectionMode": "INTERNAL_LOCKED",
       "actuation": "CONJUNTO",
       "kitTag": "KIT_FOUNDRY_VAULT",
-      "version": 2,
-      "sha256": "9b7fda42d7a2f4a243070bbd32605f2ee2d2cb98513fcb284fba2a07133fe89d"
+      "version": 3,
+      "sha256": "7a853dd224ff088f2848467bf4c28aad97fd5997f99d054968ba5b32c34300c9"
     },
     {
       "id": "chip_3a8a8f132a",
@@ -229,8 +229,8 @@
       "protectionMode": "INTERNAL_LOCKED",
       "actuation": "CONJUNTO",
       "kitTag": "KIT_FOUNDRY_VAULT",
-      "version": 2,
-      "sha256": "87c7fb020e59461790713f51857f6f6d66553503cb16e152f90d5e9d8cf42d53"
+      "version": 3,
+      "sha256": "3de905fe02f426755d176d65dca0c67ec985de947e15392abc59062e2d360da1"
     },
     {
       "id": "chip_7b2368a39f",
@@ -244,8 +244,8 @@
       "protectionMode": "INTERNAL_LOCKED",
       "actuation": "CONJUNTO",
       "kitTag": "KIT_FOUNDRY_VAULT",
-      "version": 3,
-      "sha256": "64296f4620508b0827bc3e79a0cdf9f7abe4ead3ef1f0aa40d60d8480ebc7ece"
+      "version": 4,
+      "sha256": "893ac335b23a92723d51e9bcd58bd2466f4a6401318fe6c0fad367a2aed50e70"
     }
   ]
 }
