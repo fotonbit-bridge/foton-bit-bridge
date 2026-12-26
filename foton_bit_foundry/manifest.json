@@ -3,7 +3,39 @@
   "foundryId": "FTB-FNDRY-E89FC1629016",
   "appSlug": "foton_bit_foundry",
   "appName": "Foton Bit Foundry",
-  "updatedAt": "2026-12-26T01:22:46.212Z",
-  "chips": [],
-  "publishedChips": []
+  "updatedAt": "2026-12-26T01:25:07.040Z",
+  "chips": [
+    {
+      "id": "chip_f275c359f7",
+      "pngFileName": "e1_s1_esquema_ontologia_chip_f275c359f7.png",
+      "pngUrl": "https://raw.githubusercontent.com/fotonbit-bridge/foton-bit-bridge/main/foton_bit_foundry/cartridges/e1_s1_esquema_ontologia_chip_f275c359f7.png",
+      "chipName": "Ontologia Foundry · 5 Níveis & Protocolo v3.0",
+      "stationIndex": 1,
+      "stationName": "Estação 1 · Engenharia & Emissão",
+      "slotIndex": 1,
+      "slotName": "S1 · Esquema & Ontologia",
+      "protectionMode": "INTERNAL_LOCKED",
+      "actuation": "CONJUNTO",
+      "kitTag": "KIT_FOUNDRY_CORE",
+      "version": 1,
+      "sha256": "9c6b6a4047297d31d56e2088e6ecc6b0c080d9b1d16519969aeabf11744375dc"
+    }
+  ],
+  "publishedChips": [
+    {
+      "id": "chip_f275c359f7",
+      "pngFileName": "e1_s1_esquema_ontologia_chip_f275c359f7.png",
+      "pngUrl": "https://raw.githubusercontent.com/fotonbit-bridge/foton-bit-bridge/main/foton_bit_foundry/cartridges/e1_s1_esquema_ontologia_chip_f275c359f7.png",
+      "chipName": "Ontologia Foundry · 5 Níveis & Protocolo v3.0",
+      "stationIndex": 1,
+      "stationName": "Estação 1 · Engenharia & Emissão",
+      "slotIndex": 1,
+      "slotName": "S1 · Esquema & Ontologia",
+      "protectionMode": "INTERNAL_LOCKED",
+      "actuation": "CONJUNTO",
+      "kitTag": "KIT_FOUNDRY_CORE",
+      "version": 1,
+      "sha256": "9c6b6a4047297d31d56e2088e6ecc6b0c080d9b1d16519969aeabf11744375dc"
+    }
+  ]
 }
