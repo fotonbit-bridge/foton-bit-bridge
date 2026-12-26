@@ -17,7 +17,7 @@
     "x": "i4oIIh-89awOD8W-t5_E-TCf3HRz44XgLFp-GM0sa_w",
     "y": "iVe2248m8W1Zsr86UaxiYfIuR6oM8cvEQxW0YLjND-M"
   },
-  "generatedAt": "2026-12-26T07:26:37.688Z",
+  "generatedAt": "2026-12-26T07:26:55.208Z",
   "topology": [
     {
       "id": "st_my4257mg_33b35f33",
@@ -119,7 +119,7 @@
         "x": "i4oIIh-89awOD8W-t5_E-TCf3HRz44XgLFp-GM0sa_w",
         "y": "iVe2248m8W1Zsr86UaxiYfIuR6oM8cvEQxW0YLjND-M"
       },
-      "signatureECDSA": "yVAPJEffe8Pgsp4AxU0G+uYL7UXG4iBjVo5Rb3BN2YoEFGaJghMnZQ2kqTXH/GZwvjMiGOxNi4ScfplMcV9rCA==",
+      "signatureECDSA": "EtW5tG6wutOI8qxeQ6rX4oE3oipQuRswx/c5bboPBWmmkdaa81ORZRJiz2mW/r0dn6jeqmDYHTlfDQ0wRff2aA==",
       "serial": "FTB-FOTONBIT-E1B1S1-V3-5216",
       "updatedAt": "2026-12-26T07:25:06.416Z"
     },
@@ -153,7 +153,7 @@
         "x": "i4oIIh-89awOD8W-t5_E-TCf3HRz44XgLFp-GM0sa_w",
         "y": "iVe2248m8W1Zsr86UaxiYfIuR6oM8cvEQxW0YLjND-M"
       },
-      "signatureECDSA": "zh2XBJkSn5etA91+Xza79PVNkm2DX9JuojE7d3aGz931wjKMwOiCqiJKjRx6X02YeyjV5EUKFIauJBZoZhPoTA==",
+      "signatureECDSA": "0HNWZHy3UTag77lc20yN+e6YDYEUgiZve2aErbDkQn92C+RNfnlpnSjRM5UGKsYKDgvb3Ss242zfdCNgnF1LUw==",
       "serial": "FTB-FOTONBIT-E1B1S2-V3-E890",
       "updatedAt": "2026-12-26T07:25:26.642Z"
     },
@@ -187,7 +187,7 @@
         "x": "i4oIIh-89awOD8W-t5_E-TCf3HRz44XgLFp-GM0sa_w",
         "y": "iVe2248m8W1Zsr86UaxiYfIuR6oM8cvEQxW0YLjND-M"
       },
-      "signatureECDSA": "ExyaH1vFYfEwQYKKBaICsmoKyDaDYSaytm2d77sLCOSl+vzItIFvVTWgiwpYg/rg6Ptu0gL9JTyVshalQ2EtGg==",
+      "signatureECDSA": "78tj+YJ9BeIkewueDrGV9I6tK0vsshVeQyzOBrQMEXuG9h7cp+B3nCDUIUtb5qiM5EeRc8zIdp+HCgfU8tAJxg==",
       "serial": "FTB-FOTONBIT-E1B1S3-V3-34E4",
       "updatedAt": "2026-12-26T07:25:45.118Z"
     },
@@ -221,7 +221,7 @@
         "x": "i4oIIh-89awOD8W-t5_E-TCf3HRz44XgLFp-GM0sa_w",
         "y": "iVe2248m8W1Zsr86UaxiYfIuR6oM8cvEQxW0YLjND-M"
       },
-      "signatureECDSA": "eqabm1UhICQx9YAiLsdClp4xEtg5N/eUcE9t5oEgKDfdfs4R9YSYcAOOxJ98M9vJh1gBGqu1JAEeRr8miejKtg==",
+      "signatureECDSA": "a4obEIKP0JngbdnY9U1cHG2jS5CoKopKkO9U5pSG3LHEIKcFmf2I2Y37gM11Xu6o2n90YB7CiHXbP0L3kTGO4g==",
       "serial": "FTB-FOTONBIT-E1B1S4-V3-78B0",
       "updatedAt": "2026-12-26T07:26:00.331Z"
     },
@@ -255,7 +255,7 @@
         "x": "i4oIIh-89awOD8W-t5_E-TCf3HRz44XgLFp-GM0sa_w",
         "y": "iVe2248m8W1Zsr86UaxiYfIuR6oM8cvEQxW0YLjND-M"
       },
-      "signatureECDSA": "+LHmUfxPbLNiRqKKNx0NTWe/qUzBJLi4v6AgoicPBlNzGjzWjzZPTKvd05/Ocl5yShPxoSSXCEhS+l5nzqM4Mg==",
+      "signatureECDSA": "sxC29eCyYXxu89ntxfcXrZCZZbtmiXIk+W/3YvTHvkdiejrtDEUnYny6NLICXa+fMuTsYXn+6+e029B2JwnCiQ==",
       "serial": "FTB-FOTONBIT-E2B1S1-V3-648D",
       "updatedAt": "2026-12-26T07:26:37.067Z"
     },
@@ -277,8 +277,8 @@
       "actuation": "CONJUNTO",
       "kitTag": null,
       "kit": null,
-      "version": 2,
-      "sha256": "492bf18970d42d4af7d9684370d136166edcd01d1d9fe5f2ef66aa0af547f9c8",
+      "version": 3,
+      "sha256": "9b48bd444e267980a911b8c080a7ba1c191a8dfbfbad24086a63619d965682ec",
       "publicKeyJwk": {
         "crv": "P-256",
         "ext": true,
@@ -289,9 +289,9 @@
         "x": "i4oIIh-89awOD8W-t5_E-TCf3HRz44XgLFp-GM0sa_w",
         "y": "iVe2248m8W1Zsr86UaxiYfIuR6oM8cvEQxW0YLjND-M"
       },
-      "signatureECDSA": "EmcskWmI4DrmTu5hV+N5jhdm8JbnA69/ctmu2xbBJlmm5yzme78eR7+zpSthA8eLNXgEJQXt9sty5VNGF0MrdQ==",
-      "serial": "FTB-FOTONBIT-E2B1S2-V2-EC5A",
-      "updatedAt": "2026-12-26T06:54:55.915Z"
+      "signatureECDSA": "EyaIDPFxfLGFBkme1uSRpgmWiIzOZmIDHc/sis9vPs+cBQebZaWsUYkcR4dzJOxFIzUZqaWXK4eptQZvCIaAAA==",
+      "serial": "FTB-FOTONBIT-E2B1S2-V3-EC5A",
+      "updatedAt": "2026-12-26T07:26:54.803Z"
     },
     {
       "id": "chip_my42el4q_02872e53",
@@ -323,7 +323,7 @@
         "x": "i4oIIh-89awOD8W-t5_E-TCf3HRz44XgLFp-GM0sa_w",
         "y": "iVe2248m8W1Zsr86UaxiYfIuR6oM8cvEQxW0YLjND-M"
       },
-      "signatureECDSA": "m2ReGNGZNameNpvbPEeXSo42GsJ4QFaZGjO0OI6C1g5TpDPqucN5QiKthiE+HadbprNiKHe0kcKCo8QhHk6elw==",
+      "signatureECDSA": "05evGXOid/qlfTWWa0m5Yf8IrzUky6CW4dJjWvsZDy/THBGMoGkD6Odj8NosA1ODUf+NW3Gn2vq4X7xW/VicWg==",
       "serial": "FTB-FOTONBIT-E2B1S3-V2-2E53",
       "updatedAt": "2026-12-26T06:55:29.462Z"
     },
@@ -357,7 +357,7 @@
         "x": "i4oIIh-89awOD8W-t5_E-TCf3HRz44XgLFp-GM0sa_w",
         "y": "iVe2248m8W1Zsr86UaxiYfIuR6oM8cvEQxW0YLjND-M"
       },
-      "signatureECDSA": "cx//An8W6CEjlHDusWHDyBquiONUJ5muVHzzuaGCOg/x1UpJAU9oErdnYNYblwmy8wZ+81aXZvPols8B3TW2Sw==",
+      "signatureECDSA": "xA+ZExr98WuyhJnEL3DmR+Tx0wEytC/P1qRycQSdxo47uJVyksfG1lysO1JLAHsSFZPzqCbPQRuREO8QDBOUUg==",
       "serial": "FTB-FOTONBIT-E2B1S4-V3-4801",
       "updatedAt": "2026-12-26T06:57:03.407Z"
     }
@@ -393,7 +393,7 @@
         "x": "i4oIIh-89awOD8W-t5_E-TCf3HRz44XgLFp-GM0sa_w",
         "y": "iVe2248m8W1Zsr86UaxiYfIuR6oM8cvEQxW0YLjND-M"
       },
-      "signatureECDSA": "yVAPJEffe8Pgsp4AxU0G+uYL7UXG4iBjVo5Rb3BN2YoEFGaJghMnZQ2kqTXH/GZwvjMiGOxNi4ScfplMcV9rCA==",
+      "signatureECDSA": "EtW5tG6wutOI8qxeQ6rX4oE3oipQuRswx/c5bboPBWmmkdaa81ORZRJiz2mW/r0dn6jeqmDYHTlfDQ0wRff2aA==",
       "serial": "FTB-FOTONBIT-E1B1S1-V3-5216",
       "updatedAt": "2026-12-26T07:25:06.416Z"
     },
@@ -427,7 +427,7 @@
         "x": "i4oIIh-89awOD8W-t5_E-TCf3HRz44XgLFp-GM0sa_w",
         "y": "iVe2248m8W1Zsr86UaxiYfIuR6oM8cvEQxW0YLjND-M"
       },
-      "signatureECDSA": "zh2XBJkSn5etA91+Xza79PVNkm2DX9JuojE7d3aGz931wjKMwOiCqiJKjRx6X02YeyjV5EUKFIauJBZoZhPoTA==",
+      "signatureECDSA": "0HNWZHy3UTag77lc20yN+e6YDYEUgiZve2aErbDkQn92C+RNfnlpnSjRM5UGKsYKDgvb3Ss242zfdCNgnF1LUw==",
       "serial": "FTB-FOTONBIT-E1B1S2-V3-E890",
       "updatedAt": "2026-12-26T07:25:26.642Z"
     },
@@ -461,7 +461,7 @@
         "x": "i4oIIh-89awOD8W-t5_E-TCf3HRz44XgLFp-GM0sa_w",
         "y": "iVe2248m8W1Zsr86UaxiYfIuR6oM8cvEQxW0YLjND-M"
       },
-      "signatureECDSA": "ExyaH1vFYfEwQYKKBaICsmoKyDaDYSaytm2d77sLCOSl+vzItIFvVTWgiwpYg/rg6Ptu0gL9JTyVshalQ2EtGg==",
+      "signatureECDSA": "78tj+YJ9BeIkewueDrGV9I6tK0vsshVeQyzOBrQMEXuG9h7cp+B3nCDUIUtb5qiM5EeRc8zIdp+HCgfU8tAJxg==",
       "serial": "FTB-FOTONBIT-E1B1S3-V3-34E4",
       "updatedAt": "2026-12-26T07:25:45.118Z"
     },
@@ -495,7 +495,7 @@
         "x": "i4oIIh-89awOD8W-t5_E-TCf3HRz44XgLFp-GM0sa_w",
         "y": "iVe2248m8W1Zsr86UaxiYfIuR6oM8cvEQxW0YLjND-M"
       },
-      "signatureECDSA": "eqabm1UhICQx9YAiLsdClp4xEtg5N/eUcE9t5oEgKDfdfs4R9YSYcAOOxJ98M9vJh1gBGqu1JAEeRr8miejKtg==",
+      "signatureECDSA": "a4obEIKP0JngbdnY9U1cHG2jS5CoKopKkO9U5pSG3LHEIKcFmf2I2Y37gM11Xu6o2n90YB7CiHXbP0L3kTGO4g==",
       "serial": "FTB-FOTONBIT-E1B1S4-V3-78B0",
       "updatedAt": "2026-12-26T07:26:00.331Z"
     },
@@ -529,7 +529,7 @@
         "x": "i4oIIh-89awOD8W-t5_E-TCf3HRz44XgLFp-GM0sa_w",
         "y": "iVe2248m8W1Zsr86UaxiYfIuR6oM8cvEQxW0YLjND-M"
       },
-      "signatureECDSA": "+LHmUfxPbLNiRqKKNx0NTWe/qUzBJLi4v6AgoicPBlNzGjzWjzZPTKvd05/Ocl5yShPxoSSXCEhS+l5nzqM4Mg==",
+      "signatureECDSA": "sxC29eCyYXxu89ntxfcXrZCZZbtmiXIk+W/3YvTHvkdiejrtDEUnYny6NLICXa+fMuTsYXn+6+e029B2JwnCiQ==",
       "serial": "FTB-FOTONBIT-E2B1S1-V3-648D",
       "updatedAt": "2026-12-26T07:26:37.067Z"
     },
@@ -551,8 +551,8 @@
       "actuation": "CONJUNTO",
       "kitTag": null,
       "kit": null,
-      "version": 2,
-      "sha256": "492bf18970d42d4af7d9684370d136166edcd01d1d9fe5f2ef66aa0af547f9c8",
+      "version": 3,
+      "sha256": "9b48bd444e267980a911b8c080a7ba1c191a8dfbfbad24086a63619d965682ec",
       "publicKeyJwk": {
         "crv": "P-256",
         "ext": true,
@@ -563,9 +563,9 @@
         "x": "i4oIIh-89awOD8W-t5_E-TCf3HRz44XgLFp-GM0sa_w",
         "y": "iVe2248m8W1Zsr86UaxiYfIuR6oM8cvEQxW0YLjND-M"
       },
-      "signatureECDSA": "EmcskWmI4DrmTu5hV+N5jhdm8JbnA69/ctmu2xbBJlmm5yzme78eR7+zpSthA8eLNXgEJQXt9sty5VNGF0MrdQ==",
-      "serial": "FTB-FOTONBIT-E2B1S2-V2-EC5A",
-      "updatedAt": "2026-12-26T06:54:55.915Z"
+      "signatureECDSA": "EyaIDPFxfLGFBkme1uSRpgmWiIzOZmIDHc/sis9vPs+cBQebZaWsUYkcR4dzJOxFIzUZqaWXK4eptQZvCIaAAA==",
+      "serial": "FTB-FOTONBIT-E2B1S2-V3-EC5A",
+      "updatedAt": "2026-12-26T07:26:54.803Z"
     },
     {
       "id": "chip_my42el4q_02872e53",
@@ -597,7 +597,7 @@
         "x": "i4oIIh-89awOD8W-t5_E-TCf3HRz44XgLFp-GM0sa_w",
         "y": "iVe2248m8W1Zsr86UaxiYfIuR6oM8cvEQxW0YLjND-M"
       },
-      "signatureECDSA": "m2ReGNGZNameNpvbPEeXSo42GsJ4QFaZGjO0OI6C1g5TpDPqucN5QiKthiE+HadbprNiKHe0kcKCo8QhHk6elw==",
+      "signatureECDSA": "05evGXOid/qlfTWWa0m5Yf8IrzUky6CW4dJjWvsZDy/THBGMoGkD6Odj8NosA1ODUf+NW3Gn2vq4X7xW/VicWg==",
       "serial": "FTB-FOTONBIT-E2B1S3-V2-2E53",
       "updatedAt": "2026-12-26T06:55:29.462Z"
     },
@@ -631,7 +631,7 @@
         "x": "i4oIIh-89awOD8W-t5_E-TCf3HRz44XgLFp-GM0sa_w",
         "y": "iVe2248m8W1Zsr86UaxiYfIuR6oM8cvEQxW0YLjND-M"
       },
-      "signatureECDSA": "cx//An8W6CEjlHDusWHDyBquiONUJ5muVHzzuaGCOg/x1UpJAU9oErdnYNYblwmy8wZ+81aXZvPols8B3TW2Sw==",
+      "signatureECDSA": "xA+ZExr98WuyhJnEL3DmR+Tx0wEytC/P1qRycQSdxo47uJVyksfG1lysO1JLAHsSFZPzqCbPQRuREO8QDBOUUg==",
       "serial": "FTB-FOTONBIT-E2B1S4-V3-4801",
       "updatedAt": "2026-12-26T06:57:03.407Z"
     }
