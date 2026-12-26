@@ -17,7 +17,7 @@
     "x": "i4oIIh-89awOD8W-t5_E-TCf3HRz44XgLFp-GM0sa_w",
     "y": "iVe2248m8W1Zsr86UaxiYfIuR6oM8cvEQxW0YLjND-M"
   },
-  "generatedAt": "2026-12-26T06:53:36.853Z",
+  "generatedAt": "2026-12-26T06:53:58.780Z",
   "topology": [
     {
       "id": "st_my4257mg_33b35f33",
@@ -119,7 +119,7 @@
         "x": "i4oIIh-89awOD8W-t5_E-TCf3HRz44XgLFp-GM0sa_w",
         "y": "iVe2248m8W1Zsr86UaxiYfIuR6oM8cvEQxW0YLjND-M"
       },
-      "signatureECDSA": "w0iM5QgN08BKxMMF6TEYMFkx8sA+Pu7Joovhx/23CeMSygDVSG2p/TjYeqy50d0HeACmyYGX1xotSYGJBrwiMw==",
+      "signatureECDSA": "SJybNDELDFttdkzUE9EWdeVLrR+kKsA2MtS6LR8XESRunVo8V+LfHlfFAa4x6/+XWZsWD2T0VmO0apULQtRnuQ==",
       "serial": "FTB-FOTONBIT-E1B1S1-V2-5216",
       "updatedAt": "2026-12-26T06:52:22.773Z"
     },
@@ -153,7 +153,7 @@
         "x": "i4oIIh-89awOD8W-t5_E-TCf3HRz44XgLFp-GM0sa_w",
         "y": "iVe2248m8W1Zsr86UaxiYfIuR6oM8cvEQxW0YLjND-M"
       },
-      "signatureECDSA": "SX9ZdNwZhdt4i+V0a6kuaFBaK3eXYQnpIFS6y7THRIW2cpqTroodjCS4tY3CoGpo/moNZ192cXNAe8Xzj1tPAQ==",
+      "signatureECDSA": "HzyCtISLR6LSbDiX2rXT/5TQVMYiwjkNzWSUoi4TgpVyjDyxu+IQFI3fpU1ngU7ESP6GmB5bG6EwBxxwX602xA==",
       "serial": "FTB-FOTONBIT-E1B1S2-V2-E890",
       "updatedAt": "2026-12-26T06:52:57.880Z"
     },
@@ -187,7 +187,7 @@
         "x": "i4oIIh-89awOD8W-t5_E-TCf3HRz44XgLFp-GM0sa_w",
         "y": "iVe2248m8W1Zsr86UaxiYfIuR6oM8cvEQxW0YLjND-M"
       },
-      "signatureECDSA": "QeINwpvcEoncEJjTEStA8IQWTLPdOliz7MAHBB4enAoa+kxyF2Z6h7Fkvc5MLy95yKLqGLiAVMvdCzO8R1DXwQ==",
+      "signatureECDSA": "7CUaPUIoPax0ezpjpOU4YwiJuA2fFe64U7dWGRUanFjiVSGTy7mB/Ll6eFOMscEFCYjZhVYPkxPQmTNGHalRCg==",
       "serial": "FTB-FOTONBIT-E1B1S3-V2-34E4",
       "updatedAt": "2026-12-26T06:53:30.103Z"
     },
@@ -195,8 +195,8 @@
       "id": "chip_my42ci35_723878b0",
       "pngFileName": "s4_painel_forja_disco_rgb_chip_my42ci35_723878b0.png",
       "pngUrl": "https://raw.githubusercontent.com/fotonbit-bridge/foton-bit-bridge/main/foton_bit_foundry/cartridges/s4_painel_forja_disco_rgb_chip_my42ci35_723878b0.png",
-      "chipName": "Chip 01",
-      "name": "Chip 01",
+      "chipName": "Foundry E1-S4 · Estúdio QR LED Centralizado & Disco RGB",
+      "name": "Foundry E1-S4 · Estúdio QR LED Centralizado & Disco RGB",
       "appSlug": "foton_bit_foundry",
       "stationIndex": 1,
       "stationName": "Estacao 1 · Engenharia & Emissao",
@@ -209,8 +209,8 @@
       "actuation": "CONJUNTO",
       "kitTag": null,
       "kit": null,
-      "version": 1,
-      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "version": 2,
+      "sha256": "26674fb27c9229d74caedb6dbd244dcd1cdc9b100b7c5389d81b5d5de821e20b",
       "publicKeyJwk": {
         "crv": "P-256",
         "ext": true,
@@ -221,9 +221,9 @@
         "x": "i4oIIh-89awOD8W-t5_E-TCf3HRz44XgLFp-GM0sa_w",
         "y": "iVe2248m8W1Zsr86UaxiYfIuR6oM8cvEQxW0YLjND-M"
       },
-      "signatureECDSA": "L8Q+7JreX/UhbqWBaKc/rrxqRueCPHKyJ+wpa4eEJ+jXXR06M37W5Xw9Y58zjad/qrSymisbRgoIep9u0H/N7A==",
-      "serial": "FTB-FOTONBIT-E1B1S4-V1-78B0",
-      "updatedAt": "2026-12-26T06:53:36.785Z"
+      "signatureECDSA": "YpiWNpF7MPNHI0J6rwcDwCAOsZIy48zNnVROVqAAPFi0K6OTZIMg+U9eSH2UUCGC2XwND9rzsTnobelcy7mCfA==",
+      "serial": "FTB-FOTONBIT-E1B1S4-V2-78B0",
+      "updatedAt": "2026-12-26T06:53:58.175Z"
     }
   ],
   "publishedChips": [
@@ -257,7 +257,7 @@
         "x": "i4oIIh-89awOD8W-t5_E-TCf3HRz44XgLFp-GM0sa_w",
         "y": "iVe2248m8W1Zsr86UaxiYfIuR6oM8cvEQxW0YLjND-M"
       },
-      "signatureECDSA": "w0iM5QgN08BKxMMF6TEYMFkx8sA+Pu7Joovhx/23CeMSygDVSG2p/TjYeqy50d0HeACmyYGX1xotSYGJBrwiMw==",
+      "signatureECDSA": "SJybNDELDFttdkzUE9EWdeVLrR+kKsA2MtS6LR8XESRunVo8V+LfHlfFAa4x6/+XWZsWD2T0VmO0apULQtRnuQ==",
       "serial": "FTB-FOTONBIT-E1B1S1-V2-5216",
       "updatedAt": "2026-12-26T06:52:22.773Z"
     },
@@ -291,7 +291,7 @@
         "x": "i4oIIh-89awOD8W-t5_E-TCf3HRz44XgLFp-GM0sa_w",
         "y": "iVe2248m8W1Zsr86UaxiYfIuR6oM8cvEQxW0YLjND-M"
       },
-      "signatureECDSA": "SX9ZdNwZhdt4i+V0a6kuaFBaK3eXYQnpIFS6y7THRIW2cpqTroodjCS4tY3CoGpo/moNZ192cXNAe8Xzj1tPAQ==",
+      "signatureECDSA": "HzyCtISLR6LSbDiX2rXT/5TQVMYiwjkNzWSUoi4TgpVyjDyxu+IQFI3fpU1ngU7ESP6GmB5bG6EwBxxwX602xA==",
       "serial": "FTB-FOTONBIT-E1B1S2-V2-E890",
       "updatedAt": "2026-12-26T06:52:57.880Z"
     },
@@ -325,7 +325,7 @@
         "x": "i4oIIh-89awOD8W-t5_E-TCf3HRz44XgLFp-GM0sa_w",
         "y": "iVe2248m8W1Zsr86UaxiYfIuR6oM8cvEQxW0YLjND-M"
       },
-      "signatureECDSA": "QeINwpvcEoncEJjTEStA8IQWTLPdOliz7MAHBB4enAoa+kxyF2Z6h7Fkvc5MLy95yKLqGLiAVMvdCzO8R1DXwQ==",
+      "signatureECDSA": "7CUaPUIoPax0ezpjpOU4YwiJuA2fFe64U7dWGRUanFjiVSGTy7mB/Ll6eFOMscEFCYjZhVYPkxPQmTNGHalRCg==",
       "serial": "FTB-FOTONBIT-E1B1S3-V2-34E4",
       "updatedAt": "2026-12-26T06:53:30.103Z"
     },
@@ -333,8 +333,8 @@
       "id": "chip_my42ci35_723878b0",
       "pngFileName": "s4_painel_forja_disco_rgb_chip_my42ci35_723878b0.png",
       "pngUrl": "https://raw.githubusercontent.com/fotonbit-bridge/foton-bit-bridge/main/foton_bit_foundry/cartridges/s4_painel_forja_disco_rgb_chip_my42ci35_723878b0.png",
-      "chipName": "Chip 01",
-      "name": "Chip 01",
+      "chipName": "Foundry E1-S4 · Estúdio QR LED Centralizado & Disco RGB",
+      "name": "Foundry E1-S4 · Estúdio QR LED Centralizado & Disco RGB",
       "appSlug": "foton_bit_foundry",
       "stationIndex": 1,
       "stationName": "Estacao 1 · Engenharia & Emissao",
@@ -347,8 +347,8 @@
       "actuation": "CONJUNTO",
       "kitTag": null,
       "kit": null,
-      "version": 1,
-      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "version": 2,
+      "sha256": "26674fb27c9229d74caedb6dbd244dcd1cdc9b100b7c5389d81b5d5de821e20b",
       "publicKeyJwk": {
         "crv": "P-256",
         "ext": true,
@@ -359,9 +359,9 @@
         "x": "i4oIIh-89awOD8W-t5_E-TCf3HRz44XgLFp-GM0sa_w",
         "y": "iVe2248m8W1Zsr86UaxiYfIuR6oM8cvEQxW0YLjND-M"
       },
-      "signatureECDSA": "L8Q+7JreX/UhbqWBaKc/rrxqRueCPHKyJ+wpa4eEJ+jXXR06M37W5Xw9Y58zjad/qrSymisbRgoIep9u0H/N7A==",
-      "serial": "FTB-FOTONBIT-E1B1S4-V1-78B0",
-      "updatedAt": "2026-12-26T06:53:36.785Z"
+      "signatureECDSA": "YpiWNpF7MPNHI0J6rwcDwCAOsZIy48zNnVROVqAAPFi0K6OTZIMg+U9eSH2UUCGC2XwND9rzsTnobelcy7mCfA==",
+      "serial": "FTB-FOTONBIT-E1B1S4-V2-78B0",
+      "updatedAt": "2026-12-26T06:53:58.175Z"
     }
   ]
 }
