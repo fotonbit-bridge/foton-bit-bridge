@@ -3,7 +3,7 @@
   "foundryId": "FTB-FNDRY-E89FC1629016",
   "appSlug": "foton_bit_foundry",
   "appName": "Foton Bit Foundry",
-  "updatedAt": "2026-12-26T05:12:21.539Z",
+  "updatedAt": "2026-12-26T05:13:50.040Z",
   "chips": [
     {
       "id": "chip_f275c359f7",
@@ -99,7 +99,7 @@
       "id": "chip_3a8a8f132a",
       "pngFileName": "e2_s3_importar_compartilhar_pacotes_chip_3a8a8f132a.png",
       "pngUrl": "https://raw.githubusercontent.com/fotonbit-bridge/foton-bit-bridge/main/foton_bit_foundry/cartridges/e2_s3_importar_compartilhar_pacotes_chip_3a8a8f132a.png",
-      "chipName": "Foundry E1-S4 · Painel Forja & Disco RGB (Sem Palco 2D/3D)",
+      "chipName": "Foundry E2-S3 · Conector GitHub REST API & Recibos ACK",
       "stationIndex": 2,
       "stationName": "Estação 2 · Cofre & Distribuição",
       "slotIndex": 3,
@@ -107,14 +107,14 @@
       "protectionMode": "INTERNAL_LOCKED",
       "actuation": "CONJUNTO",
       "kitTag": "KIT_FOUNDRY_VAULT",
-      "version": 4,
-      "sha256": "ddafa1ad7cecf441e63fa684b63313a1a27b424cfceb3d7681560357fd8def33"
+      "version": 5,
+      "sha256": "fa0b7c9d0993c8d9c52ec2e6e70b6147b0c245e6be8314d7c663e75bf861ad0f"
     },
     {
       "id": "chip_7b2368a39f",
       "pngFileName": "e2_s4_painel_cofre_ledger_chip_7b2368a39f.png",
       "pngUrl": "https://raw.githubusercontent.com/fotonbit-bridge/foton-bit-bridge/main/foton_bit_foundry/cartridges/e2_s4_painel_cofre_ledger_chip_7b2368a39f.png",
-      "chipName": "Foundry E2-S4 · Display Executivo do Cofre, Ledger & DR",
+      "chipName": "Foundry E2-S4 · Painel Blueprints, Kit Fábrica, Prompt Base & Ledger",
       "stationIndex": 2,
       "stationName": "Estação 2 · Cofre & Distribuição",
       "slotIndex": 4,
@@ -122,8 +122,8 @@
       "protectionMode": "INTERNAL_LOCKED",
       "actuation": "CONJUNTO",
       "kitTag": "KIT_FOUNDRY_VAULT",
-      "version": 4,
-      "sha256": "893ac335b23a92723d51e9bcd58bd2466f4a6401318fe6c0fad367a2aed50e70"
+      "version": 5,
+      "sha256": "d4e3dd25203b3cbeee8d8850b63bf664a847c0500df044f3419229ff64d12e75"
     }
   ],
   "publishedChips": [
@@ -221,7 +221,7 @@
       "id": "chip_3a8a8f132a",
       "pngFileName": "e2_s3_importar_compartilhar_pacotes_chip_3a8a8f132a.png",
       "pngUrl": "https://raw.githubusercontent.com/fotonbit-bridge/foton-bit-bridge/main/foton_bit_foundry/cartridges/e2_s3_importar_compartilhar_pacotes_chip_3a8a8f132a.png",
-      "chipName": "Foundry E1-S4 · Painel Forja & Disco RGB (Sem Palco 2D/3D)",
+      "chipName": "Foundry E2-S3 · Conector GitHub REST API & Recibos ACK",
       "stationIndex": 2,
       "stationName": "Estação 2 · Cofre & Distribuição",
       "slotIndex": 3,
@@ -229,14 +229,14 @@
       "protectionMode": "INTERNAL_LOCKED",
       "actuation": "CONJUNTO",
       "kitTag": "KIT_FOUNDRY_VAULT",
-      "version": 4,
-      "sha256": "ddafa1ad7cecf441e63fa684b63313a1a27b424cfceb3d7681560357fd8def33"
+      "version": 5,
+      "sha256": "fa0b7c9d0993c8d9c52ec2e6e70b6147b0c245e6be8314d7c663e75bf861ad0f"
     },
     {
       "id": "chip_7b2368a39f",
       "pngFileName": "e2_s4_painel_cofre_ledger_chip_7b2368a39f.png",
       "pngUrl": "https://raw.githubusercontent.com/fotonbit-bridge/foton-bit-bridge/main/foton_bit_foundry/cartridges/e2_s4_painel_cofre_ledger_chip_7b2368a39f.png",
-      "chipName": "Foundry E2-S4 · Display Executivo do Cofre, Ledger & DR",
+      "chipName": "Foundry E2-S4 · Painel Blueprints, Kit Fábrica, Prompt Base & Ledger",
       "stationIndex": 2,
       "stationName": "Estação 2 · Cofre & Distribuição",
       "slotIndex": 4,
@@ -244,8 +244,8 @@
       "protectionMode": "INTERNAL_LOCKED",
       "actuation": "CONJUNTO",
       "kitTag": "KIT_FOUNDRY_VAULT",
-      "version": 4,
-      "sha256": "893ac335b23a92723d51e9bcd58bd2466f4a6401318fe6c0fad367a2aed50e70"
+      "version": 5,
+      "sha256": "d4e3dd25203b3cbeee8d8850b63bf664a847c0500df044f3419229ff64d12e75"
     }
   ]
 }
