@@ -17,7 +17,7 @@
     "x": "i4oIIh-89awOD8W-t5_E-TCf3HRz44XgLFp-GM0sa_w",
     "y": "iVe2248m8W1Zsr86UaxiYfIuR6oM8cvEQxW0YLjND-M"
   },
-  "generatedAt": "2026-12-26T06:47:56.699Z",
+  "generatedAt": "2026-12-26T06:51:36.142Z",
   "topology": [
     {
       "id": "st_my4257mg_33b35f33",
@@ -88,6 +88,76 @@
       ]
     }
   ],
-  "chips": [],
-  "publishedChips": []
+  "chips": [
+    {
+      "id": "chip_my429wxp_4fc15216",
+      "pngFileName": "s1_esquema_ontologia_chip_my429wxp_4fc15216.png",
+      "pngUrl": "https://raw.githubusercontent.com/fotonbit-bridge/foton-bit-bridge/main/foton_bit_foundry/cartridges/s1_esquema_ontologia_chip_my429wxp_4fc15216.png",
+      "chipName": "Chip 01",
+      "name": "Chip 01",
+      "appSlug": "foton_bit_foundry",
+      "stationIndex": 1,
+      "stationName": "Estacao 1 · Engenharia & Emissao",
+      "busIndex": 1,
+      "busName": "Barramento 01-E1",
+      "slotIndex": 1,
+      "slotName": "S1 · Esquema & Ontologia",
+      "protectionMode": "INTERNAL_LOCKED",
+      "mode": "INTERNAL_LOCKED",
+      "actuation": "CONJUNTO",
+      "kitTag": null,
+      "kit": null,
+      "version": 1,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "publicKeyJwk": {
+        "crv": "P-256",
+        "ext": true,
+        "key_ops": [
+          "verify"
+        ],
+        "kty": "EC",
+        "x": "i4oIIh-89awOD8W-t5_E-TCf3HRz44XgLFp-GM0sa_w",
+        "y": "iVe2248m8W1Zsr86UaxiYfIuR6oM8cvEQxW0YLjND-M"
+      },
+      "signatureECDSA": "CXkaa9ZwRoibRWL5NJ8ycfEwP0nJdBt1AioTxyf4UiWVNWQhK/t7wBfUUy671ZUrTFlDIcfb7T0pjCKyV8Bdqw==",
+      "serial": "FTB-FOTONBIT-E1B1S1-V1-5216",
+      "updatedAt": "2026-12-26T06:51:36.061Z"
+    }
+  ],
+  "publishedChips": [
+    {
+      "id": "chip_my429wxp_4fc15216",
+      "pngFileName": "s1_esquema_ontologia_chip_my429wxp_4fc15216.png",
+      "pngUrl": "https://raw.githubusercontent.com/fotonbit-bridge/foton-bit-bridge/main/foton_bit_foundry/cartridges/s1_esquema_ontologia_chip_my429wxp_4fc15216.png",
+      "chipName": "Chip 01",
+      "name": "Chip 01",
+      "appSlug": "foton_bit_foundry",
+      "stationIndex": 1,
+      "stationName": "Estacao 1 · Engenharia & Emissao",
+      "busIndex": 1,
+      "busName": "Barramento 01-E1",
+      "slotIndex": 1,
+      "slotName": "S1 · Esquema & Ontologia",
+      "protectionMode": "INTERNAL_LOCKED",
+      "mode": "INTERNAL_LOCKED",
+      "actuation": "CONJUNTO",
+      "kitTag": null,
+      "kit": null,
+      "version": 1,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "publicKeyJwk": {
+        "crv": "P-256",
+        "ext": true,
+        "key_ops": [
+          "verify"
+        ],
+        "kty": "EC",
+        "x": "i4oIIh-89awOD8W-t5_E-TCf3HRz44XgLFp-GM0sa_w",
+        "y": "iVe2248m8W1Zsr86UaxiYfIuR6oM8cvEQxW0YLjND-M"
+      },
+      "signatureECDSA": "CXkaa9ZwRoibRWL5NJ8ycfEwP0nJdBt1AioTxyf4UiWVNWQhK/t7wBfUUy671ZUrTFlDIcfb7T0pjCKyV8Bdqw==",
+      "serial": "FTB-FOTONBIT-E1B1S1-V1-5216",
+      "updatedAt": "2026-12-26T06:51:36.061Z"
+    }
+  ]
 }
