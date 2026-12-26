@@ -3,7 +3,7 @@
   "foundryId": "FTB-FNDRY-E89FC1629016",
   "appSlug": "foton_bit_foundry",
   "appName": "Foton Bit Foundry",
-  "updatedAt": "2026-12-26T03:38:08.561Z",
+  "updatedAt": "2026-12-26T04:11:08.480Z",
   "chips": [
     {
       "id": "chip_f275c359f7",
@@ -114,16 +114,16 @@
       "id": "chip_7b2368a39f",
       "pngFileName": "e2_s4_painel_cofre_ledger_chip_7b2368a39f.png",
       "pngUrl": "https://raw.githubusercontent.com/fotonbit-bridge/foton-bit-bridge/main/foton_bit_foundry/cartridges/e2_s4_painel_cofre_ledger_chip_7b2368a39f.png",
-      "chipName": "Foundry E1-S4 · Display Executivo da Engenharia & Forja",
+      "chipName": "Foundry E2-S4 · Display Executivo do Cofre, Ledger & DR",
       "stationIndex": 2,
       "stationName": "Estação 2 · Cofre & Distribuição",
       "slotIndex": 4,
       "slotName": "S4 · Painel Cofre & Ledger",
       "protectionMode": "INTERNAL_LOCKED",
       "actuation": "CONJUNTO",
-      "kitTag": "KIT_FOUNDRY_CORE",
-      "version": 2,
-      "sha256": "49843412712ceec5afaff9afef71dfdd8f0ddffc028ec9d9dc7c72159a266915"
+      "kitTag": "KIT_FOUNDRY_VAULT",
+      "version": 3,
+      "sha256": "64296f4620508b0827bc3e79a0cdf9f7abe4ead3ef1f0aa40d60d8480ebc7ece"
     }
   ],
   "publishedChips": [
@@ -236,16 +236,16 @@
       "id": "chip_7b2368a39f",
       "pngFileName": "e2_s4_painel_cofre_ledger_chip_7b2368a39f.png",
       "pngUrl": "https://raw.githubusercontent.com/fotonbit-bridge/foton-bit-bridge/main/foton_bit_foundry/cartridges/e2_s4_painel_cofre_ledger_chip_7b2368a39f.png",
-      "chipName": "Foundry E1-S4 · Display Executivo da Engenharia & Forja",
+      "chipName": "Foundry E2-S4 · Display Executivo do Cofre, Ledger & DR",
       "stationIndex": 2,
       "stationName": "Estação 2 · Cofre & Distribuição",
       "slotIndex": 4,
       "slotName": "S4 · Painel Cofre & Ledger",
       "protectionMode": "INTERNAL_LOCKED",
       "actuation": "CONJUNTO",
-      "kitTag": "KIT_FOUNDRY_CORE",
-      "version": 2,
-      "sha256": "49843412712ceec5afaff9afef71dfdd8f0ddffc028ec9d9dc7c72159a266915"
+      "kitTag": "KIT_FOUNDRY_VAULT",
+      "version": 3,
+      "sha256": "64296f4620508b0827bc3e79a0cdf9f7abe4ead3ef1f0aa40d60d8480ebc7ece"
     }
   ]
 }
