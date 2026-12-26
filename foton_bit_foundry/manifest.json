@@ -3,13 +3,13 @@
   "foundryId": "FTB-FNDRY-E89FC1629016",
   "appSlug": "foton_bit_foundry",
   "appName": "Foton Bit Foundry",
-  "updatedAt": "2026-12-26T05:04:35.279Z",
+  "updatedAt": "2026-12-26T05:05:58.318Z",
   "chips": [
     {
       "id": "chip_f275c359f7",
       "pngFileName": "e1_s1_esquema_ontologia_chip_f275c359f7.png",
       "pngUrl": "https://raw.githubusercontent.com/fotonbit-bridge/foton-bit-bridge/main/foton_bit_foundry/cartridges/e1_s1_esquema_ontologia_chip_f275c359f7.png",
-      "chipName": "Foundry E1-S1 · Ontologia 5 Níveis & Protocolo v3.0",
+      "chipName": "Foundry E1-S1 · Ontologia 5 Níveis & Carteira por Kits",
       "stationIndex": 1,
       "stationName": "Estação 1 · Engenharia & Emissão",
       "slotIndex": 1,
@@ -17,8 +17,8 @@
       "protectionMode": "INTERNAL_LOCKED",
       "actuation": "CONJUNTO",
       "kitTag": "KIT_FOUNDRY_CORE",
-      "version": 5,
-      "sha256": "2c27b58278b7c5e0c90d05f7dd14c3cf759d7c426112cd6ec979cdee3218a205"
+      "version": 6,
+      "sha256": "a3841ba662ab49d8fc92b99af17e150a2469da42d4862341e2a0e5b9ac02d46d"
     },
     {
       "id": "chip_36e11dded9",
@@ -32,8 +32,8 @@
       "protectionMode": "INTERNAL_LOCKED",
       "actuation": "CONJUNTO",
       "kitTag": "KIT_FOUNDRY_CORE",
-      "version": 4,
-      "sha256": "24beb34cdc1fbbb3e5b4550d5b876a5a62cd714d5ce401f554da060ae7e6ff2f"
+      "version": 5,
+      "sha256": "338ef61820771bc0a892c7d617ea88dd0f8d61eb4d3c8438baee152683104cbe"
     },
     {
       "id": "chip_2e5e317a3d",
@@ -131,7 +131,7 @@
       "id": "chip_f275c359f7",
       "pngFileName": "e1_s1_esquema_ontologia_chip_f275c359f7.png",
       "pngUrl": "https://raw.githubusercontent.com/fotonbit-bridge/foton-bit-bridge/main/foton_bit_foundry/cartridges/e1_s1_esquema_ontologia_chip_f275c359f7.png",
-      "chipName": "Foundry E1-S1 · Ontologia 5 Níveis & Protocolo v3.0",
+      "chipName": "Foundry E1-S1 · Ontologia 5 Níveis & Carteira por Kits",
       "stationIndex": 1,
       "stationName": "Estação 1 · Engenharia & Emissão",
       "slotIndex": 1,
@@ -139,8 +139,8 @@
       "protectionMode": "INTERNAL_LOCKED",
       "actuation": "CONJUNTO",
       "kitTag": "KIT_FOUNDRY_CORE",
-      "version": 5,
-      "sha256": "2c27b58278b7c5e0c90d05f7dd14c3cf759d7c426112cd6ec979cdee3218a205"
+      "version": 6,
+      "sha256": "a3841ba662ab49d8fc92b99af17e150a2469da42d4862341e2a0e5b9ac02d46d"
     },
     {
       "id": "chip_36e11dded9",
@@ -154,8 +154,8 @@
       "protectionMode": "INTERNAL_LOCKED",
       "actuation": "CONJUNTO",
       "kitTag": "KIT_FOUNDRY_CORE",
-      "version": 4,
-      "sha256": "24beb34cdc1fbbb3e5b4550d5b876a5a62cd714d5ce401f554da060ae7e6ff2f"
+      "version": 5,
+      "sha256": "338ef61820771bc0a892c7d617ea88dd0f8d61eb4d3c8438baee152683104cbe"
     },
     {
       "id": "chip_2e5e317a3d",
