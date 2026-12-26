@@ -1,251 +1,639 @@
 {
-  "protocol": "FOTON_BIT_BRIDGE_MANIFEST_V6",
-  "foundryId": "FTB-FNDRY-E89FC1629016",
+  "schema": "FOTON_GITHUB_CDN_MANIFEST_V1",
   "appSlug": "foton_bit_foundry",
   "appName": "Foton Bit Foundry",
-  "updatedAt": "2026-12-26T07:10:20.727Z",
+  "appActive": true,
+  "repository": "fotonbit-bridge/foton-bit-bridge",
+  "branch": "main",
+  "cdnBaseUrl": "https://raw.githubusercontent.com/fotonbit-bridge/foton-bit-bridge/main",
+  "signerFingerprint": "A0D5AA5436F1CFDD",
+  "publicKeyJwk": {
+    "crv": "P-256",
+    "ext": true,
+    "key_ops": [
+      "verify"
+    ],
+    "kty": "EC",
+    "x": "i4oIIh-89awOD8W-t5_E-TCf3HRz44XgLFp-GM0sa_w",
+    "y": "iVe2248m8W1Zsr86UaxiYfIuR6oM8cvEQxW0YLjND-M"
+  },
+  "generatedAt": "2026-12-26T07:25:06.959Z",
+  "topology": [
+    {
+      "id": "st_my4257mg_33b35f33",
+      "stationIndex": 1,
+      "name": "Estacao 1 · Engenharia & Emissao",
+      "buses": [
+        {
+          "id": "bus_my4257mg_f485f4b6",
+          "busIndex": 1,
+          "name": "Barramento 01-E1",
+          "slots": [
+            {
+              "id": "slot_my4257mg_bdbc765d",
+              "index": 1,
+              "name": "S1 · Esquema & Ontologia"
+            },
+            {
+              "id": "slot_my4257mg_c12c74f8",
+              "index": 2,
+              "name": "S2 · Motor QR LED & Cripto"
+            },
+            {
+              "id": "slot_my4257mg_4db77313",
+              "index": 3,
+              "name": "S3 · Ingestao & Intercambio"
+            },
+            {
+              "id": "slot_my4257mg_f00aa875",
+              "index": 4,
+              "name": "S4 · Painel Forja & Disco RGB"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "st_my4257mg_fc66b4a9",
+      "stationIndex": 2,
+      "name": "Estacao 2 · Cofre & Distribuicao",
+      "buses": [
+        {
+          "id": "bus_my4257mg_e66f0911",
+          "busIndex": 1,
+          "name": "Barramento 01-E2",
+          "slots": [
+            {
+              "id": "slot_my4257mg_5f0a91f9",
+              "index": 1,
+              "name": "S1 · Regras de Auditoria"
+            },
+            {
+              "id": "slot_my4257mg_29bbdcce",
+              "index": 2,
+              "name": "S2 · Motor Ponte & Reconstrucao"
+            },
+            {
+              "id": "slot_my4257mg_85192767",
+              "index": 3,
+              "name": "S3 · Importar & Compartilhar Pacotes"
+            },
+            {
+              "id": "slot_my4257mg_8b3ce8ee",
+              "index": 4,
+              "name": "S4 · Painel Cofre & Ledger"
+            }
+          ]
+        }
+      ]
+    }
+  ],
   "chips": [
     {
-      "id": "chip_f275c359f7",
-      "pngFileName": "e1_s1_esquema_ontologia_chip_f275c359f7.png",
-      "pngUrl": "https://raw.githubusercontent.com/fotonbit-bridge/foton-bit-bridge/main/foton_bit_foundry/cartridges/e1_s1_esquema_ontologia_chip_f275c359f7.png",
+      "id": "chip_my429wxp_4fc15216",
+      "pngFileName": "s1_esquema_ontologia_chip_my429wxp_4fc15216.png",
+      "pngUrl": "https://raw.githubusercontent.com/fotonbit-bridge/foton-bit-bridge/main/foton_bit_foundry/cartridges/s1_esquema_ontologia_chip_my429wxp_4fc15216.png",
       "chipName": "Foundry E1-S1 · Ontologia 5 Níveis & Carteira por Kits",
+      "name": "Foundry E1-S1 · Ontologia 5 Níveis & Carteira por Kits",
+      "appSlug": "foton_bit_foundry",
       "stationIndex": 1,
-      "stationName": "Estação 1 · Engenharia & Emissão",
+      "stationName": "Estacao 1 · Engenharia & Emissao",
+      "busIndex": 1,
+      "busName": "Barramento 01-E1",
       "slotIndex": 1,
       "slotName": "S1 · Esquema & Ontologia",
       "protectionMode": "INTERNAL_LOCKED",
+      "mode": "INTERNAL_LOCKED",
       "actuation": "CONJUNTO",
-      "kitTag": "KIT_FOUNDRY_CORE",
-      "version": 8,
-      "sha256": "2595cd3fc462872245ef99d7fe20af8182a24f4c21bab239e93a536fef615738"
+      "kitTag": null,
+      "kit": null,
+      "version": 3,
+      "sha256": "854cbbedcf2d58446d1cde4b1b9eb501db4b4eca1da111659ff314323c529dc4",
+      "publicKeyJwk": {
+        "crv": "P-256",
+        "ext": true,
+        "key_ops": [
+          "verify"
+        ],
+        "kty": "EC",
+        "x": "i4oIIh-89awOD8W-t5_E-TCf3HRz44XgLFp-GM0sa_w",
+        "y": "iVe2248m8W1Zsr86UaxiYfIuR6oM8cvEQxW0YLjND-M"
+      },
+      "signatureECDSA": "156lnI1VLkTn2NT7bg7+QkBoUPd4h2R/vIFjqURfYsrnwTjHle9ccxw+VdviWIXeCuIZl9AlfzkN7/7qnURwwQ==",
+      "serial": "FTB-FOTONBIT-E1B1S1-V3-5216",
+      "updatedAt": "2026-12-26T07:25:06.416Z"
     },
     {
-      "id": "chip_36e11dded9",
-      "pngFileName": "e1_s2_motor_qr_led_cripto_chip_36e11dded9.png",
-      "pngUrl": "https://raw.githubusercontent.com/fotonbit-bridge/foton-bit-bridge/main/foton_bit_foundry/cartridges/e1_s2_motor_qr_led_cripto_chip_36e11dded9.png",
-      "chipName": "Foundry E1-S2 · Motor QR Code LED, Blindagem Óptica & ECDSA",
+      "id": "chip_my42b3ct_120be890",
+      "pngFileName": "s2_motor_qr_led_cripto_chip_my42b3ct_120be890.png",
+      "pngUrl": "https://raw.githubusercontent.com/fotonbit-bridge/foton-bit-bridge/main/foton_bit_foundry/cartridges/s2_motor_qr_led_cripto_chip_my42b3ct_120be890.png",
+      "chipName": "Foundry E1-S2 · Motor QR Code LED, Cripto & Instalador de Kits",
+      "name": "Foundry E1-S2 · Motor QR Code LED, Cripto & Instalador de Kits",
+      "appSlug": "foton_bit_foundry",
       "stationIndex": 1,
-      "stationName": "Estação 1 · Engenharia & Emissão",
+      "stationName": "Estacao 1 · Engenharia & Emissao",
+      "busIndex": 1,
+      "busName": "Barramento 01-E1",
       "slotIndex": 2,
       "slotName": "S2 · Motor QR LED & Cripto",
       "protectionMode": "INTERNAL_LOCKED",
+      "mode": "INTERNAL_LOCKED",
       "actuation": "CONJUNTO",
-      "kitTag": "KIT_FOUNDRY_CORE",
-      "version": 7,
-      "sha256": "61b7306943b29744831ecbc37bc04dc8aa3c10bf92785025cedad08bc474d5a9"
+      "kitTag": null,
+      "kit": null,
+      "version": 2,
+      "sha256": "9f14a6af112d2b76ec00aab516a223857c0c3cd51f6140ec79d043e311a78d43",
+      "publicKeyJwk": {
+        "crv": "P-256",
+        "ext": true,
+        "key_ops": [
+          "verify"
+        ],
+        "kty": "EC",
+        "x": "i4oIIh-89awOD8W-t5_E-TCf3HRz44XgLFp-GM0sa_w",
+        "y": "iVe2248m8W1Zsr86UaxiYfIuR6oM8cvEQxW0YLjND-M"
+      },
+      "signatureECDSA": "bYj1S6I32gFkrdjS6eaal0CeTAMEcr00Vf0gpMvCNj40EeBm/albqjfFlrVUWl3iTzEzVmexKHqyxksj217saA==",
+      "serial": "FTB-FOTONBIT-E1B1S2-V2-E890",
+      "updatedAt": "2026-12-26T06:52:57.880Z"
     },
     {
-      "id": "chip_2e5e317a3d",
-      "pngFileName": "e1_s3_ingestao_intercambio_chip_2e5e317a3d.png",
-      "pngUrl": "https://raw.githubusercontent.com/fotonbit-bridge/foton-bit-bridge/main/foton_bit_foundry/cartridges/e1_s3_ingestao_intercambio_chip_2e5e317a3d.png",
+      "id": "chip_my42bsrf_0b4534e4",
+      "pngFileName": "s3_ingestao_intercambio_chip_my42bsrf_0b4534e4.png",
+      "pngUrl": "https://raw.githubusercontent.com/fotonbit-bridge/foton-bit-bridge/main/foton_bit_foundry/cartridges/s3_ingestao_intercambio_chip_my42bsrf_0b4534e4.png",
       "chipName": "Foundry E1-S3 · Editor Contextual de Apps, Slots & Cartuchos",
+      "name": "Foundry E1-S3 · Editor Contextual de Apps, Slots & Cartuchos",
+      "appSlug": "foton_bit_foundry",
       "stationIndex": 1,
-      "stationName": "Estação 1 · Engenharia & Emissão",
+      "stationName": "Estacao 1 · Engenharia & Emissao",
+      "busIndex": 1,
+      "busName": "Barramento 01-E1",
       "slotIndex": 3,
-      "slotName": "S3 · Ingestão & Intercâmbio",
+      "slotName": "S3 · Ingestao & Intercambio",
       "protectionMode": "INTERNAL_LOCKED",
+      "mode": "INTERNAL_LOCKED",
       "actuation": "CONJUNTO",
-      "kitTag": "KIT_FOUNDRY_CORE",
-      "version": 7,
-      "sha256": "445394f08401aa86373bf27a4433638b38d5e33435ba5cb5150866410156d01a"
+      "kitTag": null,
+      "kit": null,
+      "version": 2,
+      "sha256": "3a1d657e5751516e321dda4ac485d74c71ab1b4e631a87f520196a7dc2c23b7f",
+      "publicKeyJwk": {
+        "crv": "P-256",
+        "ext": true,
+        "key_ops": [
+          "verify"
+        ],
+        "kty": "EC",
+        "x": "i4oIIh-89awOD8W-t5_E-TCf3HRz44XgLFp-GM0sa_w",
+        "y": "iVe2248m8W1Zsr86UaxiYfIuR6oM8cvEQxW0YLjND-M"
+      },
+      "signatureECDSA": "OnmtzBZZ51y77ymxbR0s+g/kJ1O03nlobx9UEXv+9U+1lLiqrkn8wQcJeXwGIN17uAKimbRbjXBzxyDVHx76zQ==",
+      "serial": "FTB-FOTONBIT-E1B1S3-V2-34E4",
+      "updatedAt": "2026-12-26T06:53:30.103Z"
     },
     {
-      "id": "chip_138a7b3d08",
-      "pngFileName": "e1_s4_painel_forja_disco_rgb_chip_138a7b3d08.png",
-      "pngUrl": "https://raw.githubusercontent.com/fotonbit-bridge/foton-bit-bridge/main/foton_bit_foundry/cartridges/e1_s4_painel_forja_disco_rgb_chip_138a7b3d08.png",
+      "id": "chip_my42ci35_723878b0",
+      "pngFileName": "s4_painel_forja_disco_rgb_chip_my42ci35_723878b0.png",
+      "pngUrl": "https://raw.githubusercontent.com/fotonbit-bridge/foton-bit-bridge/main/foton_bit_foundry/cartridges/s4_painel_forja_disco_rgb_chip_my42ci35_723878b0.png",
       "chipName": "Foundry E1-S4 · Estúdio QR LED Centralizado & Disco RGB",
+      "name": "Foundry E1-S4 · Estúdio QR LED Centralizado & Disco RGB",
+      "appSlug": "foton_bit_foundry",
       "stationIndex": 1,
-      "stationName": "Estação 1 · Engenharia & Emissão",
+      "stationName": "Estacao 1 · Engenharia & Emissao",
+      "busIndex": 1,
+      "busName": "Barramento 01-E1",
       "slotIndex": 4,
       "slotName": "S4 · Painel Forja & Disco RGB",
       "protectionMode": "INTERNAL_LOCKED",
+      "mode": "INTERNAL_LOCKED",
       "actuation": "CONJUNTO",
-      "kitTag": "KIT_FOUNDRY_GENESIS",
-      "version": 6,
-      "sha256": "4e2c5c4cc9d0ad2f819964f5a767a8f41915a66298166ee31b90fe4ec4346ad5"
+      "kitTag": null,
+      "kit": null,
+      "version": 2,
+      "sha256": "26674fb27c9229d74caedb6dbd244dcd1cdc9b100b7c5389d81b5d5de821e20b",
+      "publicKeyJwk": {
+        "crv": "P-256",
+        "ext": true,
+        "key_ops": [
+          "verify"
+        ],
+        "kty": "EC",
+        "x": "i4oIIh-89awOD8W-t5_E-TCf3HRz44XgLFp-GM0sa_w",
+        "y": "iVe2248m8W1Zsr86UaxiYfIuR6oM8cvEQxW0YLjND-M"
+      },
+      "signatureECDSA": "W51FXcRpaEUyCJURDL1rk8M0O+2UUHkGrQGM/XIv8jotF45n4kzymO2ePJXa2ukNEgLObaHTW76YRb/OjpqZ/A==",
+      "serial": "FTB-FOTONBIT-E1B1S4-V2-78B0",
+      "updatedAt": "2026-12-26T06:53:58.175Z"
     },
     {
-      "id": "chip_e9b85ad0c3",
-      "pngFileName": "e2_s1_regras_auditoria_chip_e9b85ad0c3.png",
-      "pngUrl": "https://raw.githubusercontent.com/fotonbit-bridge/foton-bit-bridge/main/foton_bit_foundry/cartridges/e2_s1_regras_auditoria_chip_e9b85ad0c3.png",
+      "id": "chip_my42d8te_942a648d",
+      "pngFileName": "s1_regras_de_auditoria_chip_my42d8te_942a648d.png",
+      "pngUrl": "https://raw.githubusercontent.com/fotonbit-bridge/foton-bit-bridge/main/foton_bit_foundry/cartridges/s1_regras_de_auditoria_chip_my42d8te_942a648d.png",
       "chipName": "Foundry E2-S1 · Regras de Reconstrução Autônoma & Ledger",
+      "name": "Foundry E2-S1 · Regras de Reconstrução Autônoma & Ledger",
+      "appSlug": "foton_bit_foundry",
       "stationIndex": 2,
-      "stationName": "Estação 2 · Cofre & Distribuição",
+      "stationName": "Estacao 2 · Cofre & Distribuicao",
+      "busIndex": 1,
+      "busName": "Barramento 01-E2",
       "slotIndex": 1,
       "slotName": "S1 · Regras de Auditoria",
       "protectionMode": "INTERNAL_LOCKED",
+      "mode": "INTERNAL_LOCKED",
       "actuation": "CONJUNTO",
-      "kitTag": "KIT_FOUNDRY_VAULT",
-      "version": 5,
-      "sha256": "2bbb5596b081201b0449b503f647dae568aca3cd4163e628305ebc2f57265436"
+      "kitTag": null,
+      "kit": null,
+      "version": 2,
+      "sha256": "4e2c25bd2ceaba076f23aaa2561b7de4587dc78cd9c69317325f861b01749887",
+      "publicKeyJwk": {
+        "crv": "P-256",
+        "ext": true,
+        "key_ops": [
+          "verify"
+        ],
+        "kty": "EC",
+        "x": "i4oIIh-89awOD8W-t5_E-TCf3HRz44XgLFp-GM0sa_w",
+        "y": "iVe2248m8W1Zsr86UaxiYfIuR6oM8cvEQxW0YLjND-M"
+      },
+      "signatureECDSA": "0McAFyF1uA5lhmH90FJGbzv6X7fW+sPLo6ukJFDxcWuv2Dox7H2ZB8ancWFMyF33600FYXN295rDQQ4rru2fbQ==",
+      "serial": "FTB-FOTONBIT-E2B1S1-V2-648D",
+      "updatedAt": "2026-12-26T06:54:29.811Z"
     },
     {
-      "id": "chip_d8e6364e77",
-      "pngFileName": "e2_s2_motor_ponte_reconstrucao_chip_d8e6364e77.png",
-      "pngUrl": "https://raw.githubusercontent.com/fotonbit-bridge/foton-bit-bridge/main/foton_bit_foundry/cartridges/e2_s2_motor_ponte_reconstrucao_chip_d8e6364e77.png",
+      "id": "chip_my42dr1x_21f1ec5a",
+      "pngFileName": "s2_motor_ponte_reconstrucao_chip_my42dr1x_21f1ec5a.png",
+      "pngUrl": "https://raw.githubusercontent.com/fotonbit-bridge/foton-bit-bridge/main/foton_bit_foundry/cartridges/s2_motor_ponte_reconstrucao_chip_my42dr1x_21f1ec5a.png",
       "chipName": "Foundry E2-S2 · Motor Auto-Sync GitHub & Compilador Blueprint/.md",
+      "name": "Foundry E2-S2 · Motor Auto-Sync GitHub & Compilador Blueprint/.md",
+      "appSlug": "foton_bit_foundry",
       "stationIndex": 2,
-      "stationName": "Estação 2 · Cofre & Distribuição",
+      "stationName": "Estacao 2 · Cofre & Distribuicao",
+      "busIndex": 1,
+      "busName": "Barramento 01-E2",
       "slotIndex": 2,
-      "slotName": "S2 · Motor Ponte & Reconstrução",
+      "slotName": "S2 · Motor Ponte & Reconstrucao",
       "protectionMode": "INTERNAL_LOCKED",
+      "mode": "INTERNAL_LOCKED",
       "actuation": "CONJUNTO",
-      "kitTag": "KIT_FOUNDRY_VAULT",
-      "version": 5,
-      "sha256": "0eead0144ba8c651d58869c98c9afdcb428db83b29a75e66063efc011a853a77"
+      "kitTag": null,
+      "kit": null,
+      "version": 2,
+      "sha256": "492bf18970d42d4af7d9684370d136166edcd01d1d9fe5f2ef66aa0af547f9c8",
+      "publicKeyJwk": {
+        "crv": "P-256",
+        "ext": true,
+        "key_ops": [
+          "verify"
+        ],
+        "kty": "EC",
+        "x": "i4oIIh-89awOD8W-t5_E-TCf3HRz44XgLFp-GM0sa_w",
+        "y": "iVe2248m8W1Zsr86UaxiYfIuR6oM8cvEQxW0YLjND-M"
+      },
+      "signatureECDSA": "et6+tBzXfY2bHIFx/ZoazIPy5JIoAW1E+MIce+zMGNla83CrCHs+sP/4DgiD1xBcm1IxLICcz+1C7k7Dedy3Jw==",
+      "serial": "FTB-FOTONBIT-E2B1S2-V2-EC5A",
+      "updatedAt": "2026-12-26T06:54:55.915Z"
     },
     {
-      "id": "chip_3a8a8f132a",
-      "pngFileName": "e2_s3_importar_compartilhar_pacotes_chip_3a8a8f132a.png",
-      "pngUrl": "https://raw.githubusercontent.com/fotonbit-bridge/foton-bit-bridge/main/foton_bit_foundry/cartridges/e2_s3_importar_compartilhar_pacotes_chip_3a8a8f132a.png",
+      "id": "chip_my42el4q_02872e53",
+      "pngFileName": "s3_importar_compartilhar_pacotes_chip_my42el4q_02872e53.png",
+      "pngUrl": "https://raw.githubusercontent.com/fotonbit-bridge/foton-bit-bridge/main/foton_bit_foundry/cartridges/s3_importar_compartilhar_pacotes_chip_my42el4q_02872e53.png",
       "chipName": "Foundry E2-S3 · Conexão Essencial Ponte GitHub CDN",
+      "name": "Foundry E2-S3 · Conexão Essencial Ponte GitHub CDN",
+      "appSlug": "foton_bit_foundry",
       "stationIndex": 2,
-      "stationName": "Estação 2 · Cofre & Distribuição",
+      "stationName": "Estacao 2 · Cofre & Distribuicao",
+      "busIndex": 1,
+      "busName": "Barramento 01-E2",
       "slotIndex": 3,
       "slotName": "S3 · Importar & Compartilhar Pacotes",
       "protectionMode": "INTERNAL_LOCKED",
+      "mode": "INTERNAL_LOCKED",
       "actuation": "CONJUNTO",
-      "kitTag": "KIT_FOUNDRY_VAULT",
-      "version": 7,
-      "sha256": "9386196e2770f55895bff19cabe3d02d22fca86006ea137637a90a4445562abd"
+      "kitTag": null,
+      "kit": null,
+      "version": 2,
+      "sha256": "176f406be6cd107e60d95196873ac35d882022f7eab186754ebe40b44b72b0b6",
+      "publicKeyJwk": {
+        "crv": "P-256",
+        "ext": true,
+        "key_ops": [
+          "verify"
+        ],
+        "kty": "EC",
+        "x": "i4oIIh-89awOD8W-t5_E-TCf3HRz44XgLFp-GM0sa_w",
+        "y": "iVe2248m8W1Zsr86UaxiYfIuR6oM8cvEQxW0YLjND-M"
+      },
+      "signatureECDSA": "k2h9U6EGrv4OKbxsn76Av5qfkG8d8Rzic9gA3dQOG3rWt3SzwZLikahbS1M4jFss3H1n5QMtD/5DKb+kAfe+/w==",
+      "serial": "FTB-FOTONBIT-E2B1S3-V2-2E53",
+      "updatedAt": "2026-12-26T06:55:29.462Z"
     },
     {
-      "id": "chip_7b2368a39f",
-      "pngFileName": "e2_s4_painel_cofre_ledger_chip_7b2368a39f.png",
-      "pngUrl": "https://raw.githubusercontent.com/fotonbit-bridge/foton-bit-bridge/main/foton_bit_foundry/cartridges/e2_s4_painel_cofre_ledger_chip_7b2368a39f.png",
-      "chipName": "Foundry E2-S4 · Painel Blueprints, Kit Fábrica, Prompt Base & Ledger",
+      "id": "chip_my42favh_fa434801",
+      "pngFileName": "s4_painel_cofre_ledger_chip_my42favh_fa434801.png",
+      "pngUrl": "https://raw.githubusercontent.com/fotonbit-bridge/foton-bit-bridge/main/foton_bit_foundry/cartridges/s4_painel_cofre_ledger_chip_my42favh_fa434801.png",
+      "chipName": "Foundry E2-S4 · Painel Reconstrução Autônoma, Blueprints & Ledger",
+      "name": "Foundry E2-S4 · Painel Reconstrução Autônoma, Blueprints & Ledger",
+      "appSlug": "foton_bit_foundry",
       "stationIndex": 2,
-      "stationName": "Estação 2 · Cofre & Distribuição",
+      "stationName": "Estacao 2 · Cofre & Distribuicao",
+      "busIndex": 1,
+      "busName": "Barramento 01-E2",
       "slotIndex": 4,
       "slotName": "S4 · Painel Cofre & Ledger",
       "protectionMode": "INTERNAL_LOCKED",
+      "mode": "INTERNAL_LOCKED",
       "actuation": "CONJUNTO",
-      "kitTag": "KIT_FOUNDRY_VAULT",
-      "version": 6,
-      "sha256": "acdfaf0bd884f87ad57c6c88b43159342638917ef6c15306cfa9bb0a7cd84625"
+      "kitTag": null,
+      "kit": null,
+      "version": 3,
+      "sha256": "4980fa02fdde687f01df0fb029d4f7a0f55aff8705b6d586353885f3df50d2a0",
+      "publicKeyJwk": {
+        "crv": "P-256",
+        "ext": true,
+        "key_ops": [
+          "verify"
+        ],
+        "kty": "EC",
+        "x": "i4oIIh-89awOD8W-t5_E-TCf3HRz44XgLFp-GM0sa_w",
+        "y": "iVe2248m8W1Zsr86UaxiYfIuR6oM8cvEQxW0YLjND-M"
+      },
+      "signatureECDSA": "iIUVKcC7K8KXkPYQ15Dgra+XJK2Wn8UoYOLYpnbJwUCeTAqv0yLND8FB2ne7ksxRBe+qAtxQLr5z/ppcpBoE3A==",
+      "serial": "FTB-FOTONBIT-E2B1S4-V3-4801",
+      "updatedAt": "2026-12-26T06:57:03.407Z"
     }
   ],
   "publishedChips": [
     {
-      "id": "chip_f275c359f7",
-      "pngFileName": "e1_s1_esquema_ontologia_chip_f275c359f7.png",
-      "pngUrl": "https://raw.githubusercontent.com/fotonbit-bridge/foton-bit-bridge/main/foton_bit_foundry/cartridges/e1_s1_esquema_ontologia_chip_f275c359f7.png",
+      "id": "chip_my429wxp_4fc15216",
+      "pngFileName": "s1_esquema_ontologia_chip_my429wxp_4fc15216.png",
+      "pngUrl": "https://raw.githubusercontent.com/fotonbit-bridge/foton-bit-bridge/main/foton_bit_foundry/cartridges/s1_esquema_ontologia_chip_my429wxp_4fc15216.png",
       "chipName": "Foundry E1-S1 · Ontologia 5 Níveis & Carteira por Kits",
+      "name": "Foundry E1-S1 · Ontologia 5 Níveis & Carteira por Kits",
+      "appSlug": "foton_bit_foundry",
       "stationIndex": 1,
-      "stationName": "Estação 1 · Engenharia & Emissão",
+      "stationName": "Estacao 1 · Engenharia & Emissao",
+      "busIndex": 1,
+      "busName": "Barramento 01-E1",
       "slotIndex": 1,
       "slotName": "S1 · Esquema & Ontologia",
       "protectionMode": "INTERNAL_LOCKED",
+      "mode": "INTERNAL_LOCKED",
       "actuation": "CONJUNTO",
-      "kitTag": "KIT_FOUNDRY_CORE",
-      "version": 8,
-      "sha256": "2595cd3fc462872245ef99d7fe20af8182a24f4c21bab239e93a536fef615738"
+      "kitTag": null,
+      "kit": null,
+      "version": 3,
+      "sha256": "854cbbedcf2d58446d1cde4b1b9eb501db4b4eca1da111659ff314323c529dc4",
+      "publicKeyJwk": {
+        "crv": "P-256",
+        "ext": true,
+        "key_ops": [
+          "verify"
+        ],
+        "kty": "EC",
+        "x": "i4oIIh-89awOD8W-t5_E-TCf3HRz44XgLFp-GM0sa_w",
+        "y": "iVe2248m8W1Zsr86UaxiYfIuR6oM8cvEQxW0YLjND-M"
+      },
+      "signatureECDSA": "156lnI1VLkTn2NT7bg7+QkBoUPd4h2R/vIFjqURfYsrnwTjHle9ccxw+VdviWIXeCuIZl9AlfzkN7/7qnURwwQ==",
+      "serial": "FTB-FOTONBIT-E1B1S1-V3-5216",
+      "updatedAt": "2026-12-26T07:25:06.416Z"
     },
     {
-      "id": "chip_36e11dded9",
-      "pngFileName": "e1_s2_motor_qr_led_cripto_chip_36e11dded9.png",
-      "pngUrl": "https://raw.githubusercontent.com/fotonbit-bridge/foton-bit-bridge/main/foton_bit_foundry/cartridges/e1_s2_motor_qr_led_cripto_chip_36e11dded9.png",
-      "chipName": "Foundry E1-S2 · Motor QR Code LED, Blindagem Óptica & ECDSA",
+      "id": "chip_my42b3ct_120be890",
+      "pngFileName": "s2_motor_qr_led_cripto_chip_my42b3ct_120be890.png",
+      "pngUrl": "https://raw.githubusercontent.com/fotonbit-bridge/foton-bit-bridge/main/foton_bit_foundry/cartridges/s2_motor_qr_led_cripto_chip_my42b3ct_120be890.png",
+      "chipName": "Foundry E1-S2 · Motor QR Code LED, Cripto & Instalador de Kits",
+      "name": "Foundry E1-S2 · Motor QR Code LED, Cripto & Instalador de Kits",
+      "appSlug": "foton_bit_foundry",
       "stationIndex": 1,
-      "stationName": "Estação 1 · Engenharia & Emissão",
+      "stationName": "Estacao 1 · Engenharia & Emissao",
+      "busIndex": 1,
+      "busName": "Barramento 01-E1",
       "slotIndex": 2,
       "slotName": "S2 · Motor QR LED & Cripto",
       "protectionMode": "INTERNAL_LOCKED",
+      "mode": "INTERNAL_LOCKED",
       "actuation": "CONJUNTO",
-      "kitTag": "KIT_FOUNDRY_CORE",
-      "version": 7,
-      "sha256": "61b7306943b29744831ecbc37bc04dc8aa3c10bf92785025cedad08bc474d5a9"
+      "kitTag": null,
+      "kit": null,
+      "version": 2,
+      "sha256": "9f14a6af112d2b76ec00aab516a223857c0c3cd51f6140ec79d043e311a78d43",
+      "publicKeyJwk": {
+        "crv": "P-256",
+        "ext": true,
+        "key_ops": [
+          "verify"
+        ],
+        "kty": "EC",
+        "x": "i4oIIh-89awOD8W-t5_E-TCf3HRz44XgLFp-GM0sa_w",
+        "y": "iVe2248m8W1Zsr86UaxiYfIuR6oM8cvEQxW0YLjND-M"
+      },
+      "signatureECDSA": "bYj1S6I32gFkrdjS6eaal0CeTAMEcr00Vf0gpMvCNj40EeBm/albqjfFlrVUWl3iTzEzVmexKHqyxksj217saA==",
+      "serial": "FTB-FOTONBIT-E1B1S2-V2-E890",
+      "updatedAt": "2026-12-26T06:52:57.880Z"
     },
     {
-      "id": "chip_2e5e317a3d",
-      "pngFileName": "e1_s3_ingestao_intercambio_chip_2e5e317a3d.png",
-      "pngUrl": "https://raw.githubusercontent.com/fotonbit-bridge/foton-bit-bridge/main/foton_bit_foundry/cartridges/e1_s3_ingestao_intercambio_chip_2e5e317a3d.png",
+      "id": "chip_my42bsrf_0b4534e4",
+      "pngFileName": "s3_ingestao_intercambio_chip_my42bsrf_0b4534e4.png",
+      "pngUrl": "https://raw.githubusercontent.com/fotonbit-bridge/foton-bit-bridge/main/foton_bit_foundry/cartridges/s3_ingestao_intercambio_chip_my42bsrf_0b4534e4.png",
       "chipName": "Foundry E1-S3 · Editor Contextual de Apps, Slots & Cartuchos",
+      "name": "Foundry E1-S3 · Editor Contextual de Apps, Slots & Cartuchos",
+      "appSlug": "foton_bit_foundry",
       "stationIndex": 1,
-      "stationName": "Estação 1 · Engenharia & Emissão",
+      "stationName": "Estacao 1 · Engenharia & Emissao",
+      "busIndex": 1,
+      "busName": "Barramento 01-E1",
       "slotIndex": 3,
-      "slotName": "S3 · Ingestão & Intercâmbio",
+      "slotName": "S3 · Ingestao & Intercambio",
       "protectionMode": "INTERNAL_LOCKED",
+      "mode": "INTERNAL_LOCKED",
       "actuation": "CONJUNTO",
-      "kitTag": "KIT_FOUNDRY_CORE",
-      "version": 7,
-      "sha256": "445394f08401aa86373bf27a4433638b38d5e33435ba5cb5150866410156d01a"
+      "kitTag": null,
+      "kit": null,
+      "version": 2,
+      "sha256": "3a1d657e5751516e321dda4ac485d74c71ab1b4e631a87f520196a7dc2c23b7f",
+      "publicKeyJwk": {
+        "crv": "P-256",
+        "ext": true,
+        "key_ops": [
+          "verify"
+        ],
+        "kty": "EC",
+        "x": "i4oIIh-89awOD8W-t5_E-TCf3HRz44XgLFp-GM0sa_w",
+        "y": "iVe2248m8W1Zsr86UaxiYfIuR6oM8cvEQxW0YLjND-M"
+      },
+      "signatureECDSA": "OnmtzBZZ51y77ymxbR0s+g/kJ1O03nlobx9UEXv+9U+1lLiqrkn8wQcJeXwGIN17uAKimbRbjXBzxyDVHx76zQ==",
+      "serial": "FTB-FOTONBIT-E1B1S3-V2-34E4",
+      "updatedAt": "2026-12-26T06:53:30.103Z"
     },
     {
-      "id": "chip_138a7b3d08",
-      "pngFileName": "e1_s4_painel_forja_disco_rgb_chip_138a7b3d08.png",
-      "pngUrl": "https://raw.githubusercontent.com/fotonbit-bridge/foton-bit-bridge/main/foton_bit_foundry/cartridges/e1_s4_painel_forja_disco_rgb_chip_138a7b3d08.png",
+      "id": "chip_my42ci35_723878b0",
+      "pngFileName": "s4_painel_forja_disco_rgb_chip_my42ci35_723878b0.png",
+      "pngUrl": "https://raw.githubusercontent.com/fotonbit-bridge/foton-bit-bridge/main/foton_bit_foundry/cartridges/s4_painel_forja_disco_rgb_chip_my42ci35_723878b0.png",
       "chipName": "Foundry E1-S4 · Estúdio QR LED Centralizado & Disco RGB",
+      "name": "Foundry E1-S4 · Estúdio QR LED Centralizado & Disco RGB",
+      "appSlug": "foton_bit_foundry",
       "stationIndex": 1,
-      "stationName": "Estação 1 · Engenharia & Emissão",
+      "stationName": "Estacao 1 · Engenharia & Emissao",
+      "busIndex": 1,
+      "busName": "Barramento 01-E1",
       "slotIndex": 4,
       "slotName": "S4 · Painel Forja & Disco RGB",
       "protectionMode": "INTERNAL_LOCKED",
+      "mode": "INTERNAL_LOCKED",
       "actuation": "CONJUNTO",
-      "kitTag": "KIT_FOUNDRY_GENESIS",
-      "version": 6,
-      "sha256": "4e2c5c4cc9d0ad2f819964f5a767a8f41915a66298166ee31b90fe4ec4346ad5"
+      "kitTag": null,
+      "kit": null,
+      "version": 2,
+      "sha256": "26674fb27c9229d74caedb6dbd244dcd1cdc9b100b7c5389d81b5d5de821e20b",
+      "publicKeyJwk": {
+        "crv": "P-256",
+        "ext": true,
+        "key_ops": [
+          "verify"
+        ],
+        "kty": "EC",
+        "x": "i4oIIh-89awOD8W-t5_E-TCf3HRz44XgLFp-GM0sa_w",
+        "y": "iVe2248m8W1Zsr86UaxiYfIuR6oM8cvEQxW0YLjND-M"
+      },
+      "signatureECDSA": "W51FXcRpaEUyCJURDL1rk8M0O+2UUHkGrQGM/XIv8jotF45n4kzymO2ePJXa2ukNEgLObaHTW76YRb/OjpqZ/A==",
+      "serial": "FTB-FOTONBIT-E1B1S4-V2-78B0",
+      "updatedAt": "2026-12-26T06:53:58.175Z"
     },
     {
-      "id": "chip_e9b85ad0c3",
-      "pngFileName": "e2_s1_regras_auditoria_chip_e9b85ad0c3.png",
-      "pngUrl": "https://raw.githubusercontent.com/fotonbit-bridge/foton-bit-bridge/main/foton_bit_foundry/cartridges/e2_s1_regras_auditoria_chip_e9b85ad0c3.png",
+      "id": "chip_my42d8te_942a648d",
+      "pngFileName": "s1_regras_de_auditoria_chip_my42d8te_942a648d.png",
+      "pngUrl": "https://raw.githubusercontent.com/fotonbit-bridge/foton-bit-bridge/main/foton_bit_foundry/cartridges/s1_regras_de_auditoria_chip_my42d8te_942a648d.png",
       "chipName": "Foundry E2-S1 · Regras de Reconstrução Autônoma & Ledger",
+      "name": "Foundry E2-S1 · Regras de Reconstrução Autônoma & Ledger",
+      "appSlug": "foton_bit_foundry",
       "stationIndex": 2,
-      "stationName": "Estação 2 · Cofre & Distribuição",
+      "stationName": "Estacao 2 · Cofre & Distribuicao",
+      "busIndex": 1,
+      "busName": "Barramento 01-E2",
       "slotIndex": 1,
       "slotName": "S1 · Regras de Auditoria",
       "protectionMode": "INTERNAL_LOCKED",
+      "mode": "INTERNAL_LOCKED",
       "actuation": "CONJUNTO",
-      "kitTag": "KIT_FOUNDRY_VAULT",
-      "version": 5,
-      "sha256": "2bbb5596b081201b0449b503f647dae568aca3cd4163e628305ebc2f57265436"
+      "kitTag": null,
+      "kit": null,
+      "version": 2,
+      "sha256": "4e2c25bd2ceaba076f23aaa2561b7de4587dc78cd9c69317325f861b01749887",
+      "publicKeyJwk": {
+        "crv": "P-256",
+        "ext": true,
+        "key_ops": [
+          "verify"
+        ],
+        "kty": "EC",
+        "x": "i4oIIh-89awOD8W-t5_E-TCf3HRz44XgLFp-GM0sa_w",
+        "y": "iVe2248m8W1Zsr86UaxiYfIuR6oM8cvEQxW0YLjND-M"
+      },
+      "signatureECDSA": "0McAFyF1uA5lhmH90FJGbzv6X7fW+sPLo6ukJFDxcWuv2Dox7H2ZB8ancWFMyF33600FYXN295rDQQ4rru2fbQ==",
+      "serial": "FTB-FOTONBIT-E2B1S1-V2-648D",
+      "updatedAt": "2026-12-26T06:54:29.811Z"
     },
     {
-      "id": "chip_d8e6364e77",
-      "pngFileName": "e2_s2_motor_ponte_reconstrucao_chip_d8e6364e77.png",
-      "pngUrl": "https://raw.githubusercontent.com/fotonbit-bridge/foton-bit-bridge/main/foton_bit_foundry/cartridges/e2_s2_motor_ponte_reconstrucao_chip_d8e6364e77.png",
+      "id": "chip_my42dr1x_21f1ec5a",
+      "pngFileName": "s2_motor_ponte_reconstrucao_chip_my42dr1x_21f1ec5a.png",
+      "pngUrl": "https://raw.githubusercontent.com/fotonbit-bridge/foton-bit-bridge/main/foton_bit_foundry/cartridges/s2_motor_ponte_reconstrucao_chip_my42dr1x_21f1ec5a.png",
       "chipName": "Foundry E2-S2 · Motor Auto-Sync GitHub & Compilador Blueprint/.md",
+      "name": "Foundry E2-S2 · Motor Auto-Sync GitHub & Compilador Blueprint/.md",
+      "appSlug": "foton_bit_foundry",
       "stationIndex": 2,
-      "stationName": "Estação 2 · Cofre & Distribuição",
+      "stationName": "Estacao 2 · Cofre & Distribuicao",
+      "busIndex": 1,
+      "busName": "Barramento 01-E2",
       "slotIndex": 2,
-      "slotName": "S2 · Motor Ponte & Reconstrução",
+      "slotName": "S2 · Motor Ponte & Reconstrucao",
       "protectionMode": "INTERNAL_LOCKED",
+      "mode": "INTERNAL_LOCKED",
       "actuation": "CONJUNTO",
-      "kitTag": "KIT_FOUNDRY_VAULT",
-      "version": 5,
-      "sha256": "0eead0144ba8c651d58869c98c9afdcb428db83b29a75e66063efc011a853a77"
+      "kitTag": null,
+      "kit": null,
+      "version": 2,
+      "sha256": "492bf18970d42d4af7d9684370d136166edcd01d1d9fe5f2ef66aa0af547f9c8",
+      "publicKeyJwk": {
+        "crv": "P-256",
+        "ext": true,
+        "key_ops": [
+          "verify"
+        ],
+        "kty": "EC",
+        "x": "i4oIIh-89awOD8W-t5_E-TCf3HRz44XgLFp-GM0sa_w",
+        "y": "iVe2248m8W1Zsr86UaxiYfIuR6oM8cvEQxW0YLjND-M"
+      },
+      "signatureECDSA": "et6+tBzXfY2bHIFx/ZoazIPy5JIoAW1E+MIce+zMGNla83CrCHs+sP/4DgiD1xBcm1IxLICcz+1C7k7Dedy3Jw==",
+      "serial": "FTB-FOTONBIT-E2B1S2-V2-EC5A",
+      "updatedAt": "2026-12-26T06:54:55.915Z"
     },
     {
-      "id": "chip_3a8a8f132a",
-      "pngFileName": "e2_s3_importar_compartilhar_pacotes_chip_3a8a8f132a.png",
-      "pngUrl": "https://raw.githubusercontent.com/fotonbit-bridge/foton-bit-bridge/main/foton_bit_foundry/cartridges/e2_s3_importar_compartilhar_pacotes_chip_3a8a8f132a.png",
+      "id": "chip_my42el4q_02872e53",
+      "pngFileName": "s3_importar_compartilhar_pacotes_chip_my42el4q_02872e53.png",
+      "pngUrl": "https://raw.githubusercontent.com/fotonbit-bridge/foton-bit-bridge/main/foton_bit_foundry/cartridges/s3_importar_compartilhar_pacotes_chip_my42el4q_02872e53.png",
       "chipName": "Foundry E2-S3 · Conexão Essencial Ponte GitHub CDN",
+      "name": "Foundry E2-S3 · Conexão Essencial Ponte GitHub CDN",
+      "appSlug": "foton_bit_foundry",
       "stationIndex": 2,
-      "stationName": "Estação 2 · Cofre & Distribuição",
+      "stationName": "Estacao 2 · Cofre & Distribuicao",
+      "busIndex": 1,
+      "busName": "Barramento 01-E2",
       "slotIndex": 3,
       "slotName": "S3 · Importar & Compartilhar Pacotes",
       "protectionMode": "INTERNAL_LOCKED",
+      "mode": "INTERNAL_LOCKED",
       "actuation": "CONJUNTO",
-      "kitTag": "KIT_FOUNDRY_VAULT",
-      "version": 7,
-      "sha256": "9386196e2770f55895bff19cabe3d02d22fca86006ea137637a90a4445562abd"
+      "kitTag": null,
+      "kit": null,
+      "version": 2,
+      "sha256": "176f406be6cd107e60d95196873ac35d882022f7eab186754ebe40b44b72b0b6",
+      "publicKeyJwk": {
+        "crv": "P-256",
+        "ext": true,
+        "key_ops": [
+          "verify"
+        ],
+        "kty": "EC",
+        "x": "i4oIIh-89awOD8W-t5_E-TCf3HRz44XgLFp-GM0sa_w",
+        "y": "iVe2248m8W1Zsr86UaxiYfIuR6oM8cvEQxW0YLjND-M"
+      },
+      "signatureECDSA": "k2h9U6EGrv4OKbxsn76Av5qfkG8d8Rzic9gA3dQOG3rWt3SzwZLikahbS1M4jFss3H1n5QMtD/5DKb+kAfe+/w==",
+      "serial": "FTB-FOTONBIT-E2B1S3-V2-2E53",
+      "updatedAt": "2026-12-26T06:55:29.462Z"
     },
     {
-      "id": "chip_7b2368a39f",
-      "pngFileName": "e2_s4_painel_cofre_ledger_chip_7b2368a39f.png",
-      "pngUrl": "https://raw.githubusercontent.com/fotonbit-bridge/foton-bit-bridge/main/foton_bit_foundry/cartridges/e2_s4_painel_cofre_ledger_chip_7b2368a39f.png",
-      "chipName": "Foundry E2-S4 · Painel Blueprints, Kit Fábrica, Prompt Base & Ledger",
+      "id": "chip_my42favh_fa434801",
+      "pngFileName": "s4_painel_cofre_ledger_chip_my42favh_fa434801.png",
+      "pngUrl": "https://raw.githubusercontent.com/fotonbit-bridge/foton-bit-bridge/main/foton_bit_foundry/cartridges/s4_painel_cofre_ledger_chip_my42favh_fa434801.png",
+      "chipName": "Foundry E2-S4 · Painel Reconstrução Autônoma, Blueprints & Ledger",
+      "name": "Foundry E2-S4 · Painel Reconstrução Autônoma, Blueprints & Ledger",
+      "appSlug": "foton_bit_foundry",
       "stationIndex": 2,
-      "stationName": "Estação 2 · Cofre & Distribuição",
+      "stationName": "Estacao 2 · Cofre & Distribuicao",
+      "busIndex": 1,
+      "busName": "Barramento 01-E2",
       "slotIndex": 4,
       "slotName": "S4 · Painel Cofre & Ledger",
       "protectionMode": "INTERNAL_LOCKED",
+      "mode": "INTERNAL_LOCKED",
       "actuation": "CONJUNTO",
-      "kitTag": "KIT_FOUNDRY_VAULT",
-      "version": 6,
-      "sha256": "acdfaf0bd884f87ad57c6c88b43159342638917ef6c15306cfa9bb0a7cd84625"
+      "kitTag": null,
+      "kit": null,
+      "version": 3,
+      "sha256": "4980fa02fdde687f01df0fb029d4f7a0f55aff8705b6d586353885f3df50d2a0",
+      "publicKeyJwk": {
+        "crv": "P-256",
+        "ext": true,
+        "key_ops": [
+          "verify"
+        ],
+        "kty": "EC",
+        "x": "i4oIIh-89awOD8W-t5_E-TCf3HRz44XgLFp-GM0sa_w",
+        "y": "iVe2248m8W1Zsr86UaxiYfIuR6oM8cvEQxW0YLjND-M"
+      },
+      "signatureECDSA": "iIUVKcC7K8KXkPYQ15Dgra+XJK2Wn8UoYOLYpnbJwUCeTAqv0yLND8FB2ne7ksxRBe+qAtxQLr5z/ppcpBoE3A==",
+      "serial": "FTB-FOTONBIT-E2B1S4-V3-4801",
+      "updatedAt": "2026-12-26T06:57:03.407Z"
     }
   ]
 }
