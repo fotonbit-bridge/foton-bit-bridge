@@ -3,7 +3,7 @@
   "foundryId": "FTB-FNDRY-E89FC1629016",
   "appSlug": "foton_bit_foundry",
   "appName": "Foton Bit Foundry",
-  "updatedAt": "2026-12-26T01:28:39.459Z",
+  "updatedAt": "2026-12-26T01:30:09.982Z",
   "chips": [
     {
       "id": "chip_f275c359f7",
@@ -64,6 +64,36 @@
       "kitTag": "KIT_FOUNDRY_CORE",
       "version": 1,
       "sha256": "9343f23121fd903419cc68e2a816a2d318d6e55fc2c9b6d80fa561382f0bccb2"
+    },
+    {
+      "id": "chip_e9b85ad0c3",
+      "pngFileName": "e2_s1_regras_auditoria_chip_e9b85ad0c3.png",
+      "pngUrl": "https://raw.githubusercontent.com/fotonbit-bridge/foton-bit-bridge/main/foton_bit_foundry/cartridges/e2_s1_regras_auditoria_chip_e9b85ad0c3.png",
+      "chipName": "Regras Ledger Enxuta & Dissipação Pós-ACK",
+      "stationIndex": 2,
+      "stationName": "Estação 2 · Cofre & Distribuição",
+      "slotIndex": 1,
+      "slotName": "S1 · Regras de Auditoria",
+      "protectionMode": "INTERNAL_LOCKED",
+      "actuation": "CONJUNTO",
+      "kitTag": "KIT_FOUNDRY_VAULT",
+      "version": 1,
+      "sha256": "091ec95436ff99d08856bba7d31348d135979a2980f5fec6cc043931cedcd125"
+    },
+    {
+      "id": "chip_d8e6364e77",
+      "pngFileName": "e2_s2_motor_ponte_reconstrucao_chip_d8e6364e77.png",
+      "pngUrl": "https://raw.githubusercontent.com/fotonbit-bridge/foton-bit-bridge/main/foton_bit_foundry/cartridges/e2_s2_motor_ponte_reconstrucao_chip_d8e6364e77.png",
+      "chipName": "Motor Auto-Sync GitHub CDN & Reconstrução Total",
+      "stationIndex": 2,
+      "stationName": "Estação 2 · Cofre & Distribuição",
+      "slotIndex": 2,
+      "slotName": "S2 · Motor Ponte & Reconstrução",
+      "protectionMode": "INTERNAL_LOCKED",
+      "actuation": "CONJUNTO",
+      "kitTag": "KIT_FOUNDRY_VAULT",
+      "version": 1,
+      "sha256": "1b768b03c7e3320321ca9cb3b5c224cb8afd14875bfdcfe5d27a830f756d5b00"
     }
   ],
   "publishedChips": [
@@ -126,6 +156,36 @@
       "kitTag": "KIT_FOUNDRY_CORE",
       "version": 1,
       "sha256": "9343f23121fd903419cc68e2a816a2d318d6e55fc2c9b6d80fa561382f0bccb2"
+    },
+    {
+      "id": "chip_e9b85ad0c3",
+      "pngFileName": "e2_s1_regras_auditoria_chip_e9b85ad0c3.png",
+      "pngUrl": "https://raw.githubusercontent.com/fotonbit-bridge/foton-bit-bridge/main/foton_bit_foundry/cartridges/e2_s1_regras_auditoria_chip_e9b85ad0c3.png",
+      "chipName": "Regras Ledger Enxuta & Dissipação Pós-ACK",
+      "stationIndex": 2,
+      "stationName": "Estação 2 · Cofre & Distribuição",
+      "slotIndex": 1,
+      "slotName": "S1 · Regras de Auditoria",
+      "protectionMode": "INTERNAL_LOCKED",
+      "actuation": "CONJUNTO",
+      "kitTag": "KIT_FOUNDRY_VAULT",
+      "version": 1,
+      "sha256": "091ec95436ff99d08856bba7d31348d135979a2980f5fec6cc043931cedcd125"
+    },
+    {
+      "id": "chip_d8e6364e77",
+      "pngFileName": "e2_s2_motor_ponte_reconstrucao_chip_d8e6364e77.png",
+      "pngUrl": "https://raw.githubusercontent.com/fotonbit-bridge/foton-bit-bridge/main/foton_bit_foundry/cartridges/e2_s2_motor_ponte_reconstrucao_chip_d8e6364e77.png",
+      "chipName": "Motor Auto-Sync GitHub CDN & Reconstrução Total",
+      "stationIndex": 2,
+      "stationName": "Estação 2 · Cofre & Distribuição",
+      "slotIndex": 2,
+      "slotName": "S2 · Motor Ponte & Reconstrução",
+      "protectionMode": "INTERNAL_LOCKED",
+      "actuation": "CONJUNTO",
+      "kitTag": "KIT_FOUNDRY_VAULT",
+      "version": 1,
+      "sha256": "1b768b03c7e3320321ca9cb3b5c224cb8afd14875bfdcfe5d27a830f756d5b00"
     }
   ]
 }
