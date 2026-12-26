@@ -3,7 +3,7 @@
   "foundryId": "FTB-FNDRY-E89FC1629016",
   "appSlug": "foton_bit_foundry",
   "appName": "Foton Bit Foundry",
-  "updatedAt": "2026-12-26T03:19:34.172Z",
+  "updatedAt": "2026-12-26T03:21:02.340Z",
   "chips": [
     {
       "id": "chip_f275c359f7",
@@ -54,16 +54,16 @@
       "id": "chip_138a7b3d08",
       "pngFileName": "e1_s4_painel_forja_disco_rgb_chip_138a7b3d08.png",
       "pngUrl": "https://raw.githubusercontent.com/fotonbit-bridge/foton-bit-bridge/main/foton_bit_foundry/cartridges/e1_s4_painel_forja_disco_rgb_chip_138a7b3d08.png",
-      "chipName": "Painel da Forja · Mapa 5 Níveis & Disco RGB 3 Pontos",
+      "chipName": "Genesis S4 · Display Executivo da Linha de Produção",
       "stationIndex": 1,
       "stationName": "Estação 1 · Engenharia & Emissão",
       "slotIndex": 4,
       "slotName": "S4 · Painel Forja & Disco RGB",
       "protectionMode": "INTERNAL_LOCKED",
       "actuation": "CONJUNTO",
-      "kitTag": "KIT_FOUNDRY_CORE",
-      "version": 1,
-      "sha256": "9343f23121fd903419cc68e2a816a2d318d6e55fc2c9b6d80fa561382f0bccb2"
+      "kitTag": "KIT_FOUNDRY_GENESIS",
+      "version": 2,
+      "sha256": "c084739ff6a5f2c0d9e933b9538d1f6dce1c34edba4027f2292fabdf2cc6344a"
     },
     {
       "id": "chip_e9b85ad0c3",
@@ -176,16 +176,16 @@
       "id": "chip_138a7b3d08",
       "pngFileName": "e1_s4_painel_forja_disco_rgb_chip_138a7b3d08.png",
       "pngUrl": "https://raw.githubusercontent.com/fotonbit-bridge/foton-bit-bridge/main/foton_bit_foundry/cartridges/e1_s4_painel_forja_disco_rgb_chip_138a7b3d08.png",
-      "chipName": "Painel da Forja · Mapa 5 Níveis & Disco RGB 3 Pontos",
+      "chipName": "Genesis S4 · Display Executivo da Linha de Produção",
       "stationIndex": 1,
       "stationName": "Estação 1 · Engenharia & Emissão",
       "slotIndex": 4,
       "slotName": "S4 · Painel Forja & Disco RGB",
       "protectionMode": "INTERNAL_LOCKED",
       "actuation": "CONJUNTO",
-      "kitTag": "KIT_FOUNDRY_CORE",
-      "version": 1,
-      "sha256": "9343f23121fd903419cc68e2a816a2d318d6e55fc2c9b6d80fa561382f0bccb2"
+      "kitTag": "KIT_FOUNDRY_GENESIS",
+      "version": 2,
+      "sha256": "c084739ff6a5f2c0d9e933b9538d1f6dce1c34edba4027f2292fabdf2cc6344a"
     },
     {
       "id": "chip_e9b85ad0c3",
