@@ -3,7 +3,7 @@
   "foundryId": "FTB-FNDRY-E89FC1629016",
   "appSlug": "foton_bit_foundry",
   "appName": "Foton Bit Foundry",
-  "updatedAt": "2026-12-26T05:51:09.981Z",
+  "updatedAt": "2026-12-26T05:52:36.661Z",
   "chips": [
     {
       "id": "chip_f275c359f7",
@@ -54,7 +54,7 @@
       "id": "chip_138a7b3d08",
       "pngFileName": "e1_s4_painel_forja_disco_rgb_chip_138a7b3d08.png",
       "pngUrl": "https://raw.githubusercontent.com/fotonbit-bridge/foton-bit-bridge/main/foton_bit_foundry/cartridges/e1_s4_painel_forja_disco_rgb_chip_138a7b3d08.png",
-      "chipName": "Foundry E1-S4 · Painel Forja & Disco RGB (Sem Palco 2D/3D)",
+      "chipName": "Foundry E1-S4 · Estúdio QR LED Centralizado & Disco RGB",
       "stationIndex": 1,
       "stationName": "Estação 1 · Engenharia & Emissão",
       "slotIndex": 4,
@@ -62,14 +62,14 @@
       "protectionMode": "INTERNAL_LOCKED",
       "actuation": "CONJUNTO",
       "kitTag": "KIT_FOUNDRY_GENESIS",
-      "version": 5,
-      "sha256": "34111ef1b323e79f2b9e06cc6ca6180925c2f50dce70f204ae5baefa3deae9a4"
+      "version": 6,
+      "sha256": "4e2c5c4cc9d0ad2f819964f5a767a8f41915a66298166ee31b90fe4ec4346ad5"
     },
     {
       "id": "chip_e9b85ad0c3",
       "pngFileName": "e2_s1_regras_auditoria_chip_e9b85ad0c3.png",
       "pngUrl": "https://raw.githubusercontent.com/fotonbit-bridge/foton-bit-bridge/main/foton_bit_foundry/cartridges/e2_s1_regras_auditoria_chip_e9b85ad0c3.png",
-      "chipName": "Foundry E2-S1 · Regras de Auditoria & Blueprints de Restauração",
+      "chipName": "Foundry E2-S1 · Regras de Reconstrução Autônoma & Ledger",
       "stationIndex": 2,
       "stationName": "Estação 2 · Cofre & Distribuição",
       "slotIndex": 1,
@@ -77,8 +77,8 @@
       "protectionMode": "INTERNAL_LOCKED",
       "actuation": "CONJUNTO",
       "kitTag": "KIT_FOUNDRY_VAULT",
-      "version": 4,
-      "sha256": "2e093b85fa4de015413e8d3185cada64e19207afaca0753bce40321884494c98"
+      "version": 5,
+      "sha256": "2bbb5596b081201b0449b503f647dae568aca3cd4163e628305ebc2f57265436"
     },
     {
       "id": "chip_d8e6364e77",
@@ -176,7 +176,7 @@
       "id": "chip_138a7b3d08",
       "pngFileName": "e1_s4_painel_forja_disco_rgb_chip_138a7b3d08.png",
       "pngUrl": "https://raw.githubusercontent.com/fotonbit-bridge/foton-bit-bridge/main/foton_bit_foundry/cartridges/e1_s4_painel_forja_disco_rgb_chip_138a7b3d08.png",
-      "chipName": "Foundry E1-S4 · Painel Forja & Disco RGB (Sem Palco 2D/3D)",
+      "chipName": "Foundry E1-S4 · Estúdio QR LED Centralizado & Disco RGB",
       "stationIndex": 1,
       "stationName": "Estação 1 · Engenharia & Emissão",
       "slotIndex": 4,
@@ -184,14 +184,14 @@
       "protectionMode": "INTERNAL_LOCKED",
       "actuation": "CONJUNTO",
       "kitTag": "KIT_FOUNDRY_GENESIS",
-      "version": 5,
-      "sha256": "34111ef1b323e79f2b9e06cc6ca6180925c2f50dce70f204ae5baefa3deae9a4"
+      "version": 6,
+      "sha256": "4e2c5c4cc9d0ad2f819964f5a767a8f41915a66298166ee31b90fe4ec4346ad5"
     },
     {
       "id": "chip_e9b85ad0c3",
       "pngFileName": "e2_s1_regras_auditoria_chip_e9b85ad0c3.png",
       "pngUrl": "https://raw.githubusercontent.com/fotonbit-bridge/foton-bit-bridge/main/foton_bit_foundry/cartridges/e2_s1_regras_auditoria_chip_e9b85ad0c3.png",
-      "chipName": "Foundry E2-S1 · Regras de Auditoria & Blueprints de Restauração",
+      "chipName": "Foundry E2-S1 · Regras de Reconstrução Autônoma & Ledger",
       "stationIndex": 2,
       "stationName": "Estação 2 · Cofre & Distribuição",
       "slotIndex": 1,
@@ -199,8 +199,8 @@
       "protectionMode": "INTERNAL_LOCKED",
       "actuation": "CONJUNTO",
       "kitTag": "KIT_FOUNDRY_VAULT",
-      "version": 4,
-      "sha256": "2e093b85fa4de015413e8d3185cada64e19207afaca0753bce40321884494c98"
+      "version": 5,
+      "sha256": "2bbb5596b081201b0449b503f647dae568aca3cd4163e628305ebc2f57265436"
     },
     {
       "id": "chip_d8e6364e77",
