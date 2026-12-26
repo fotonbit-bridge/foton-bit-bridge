@@ -3,22 +3,22 @@
   "foundryId": "FTB-FNDRY-E89FC1629016",
   "appSlug": "foton_bit_foundry",
   "appName": "Foton Bit Foundry",
-  "updatedAt": "2026-12-26T03:21:02.340Z",
+  "updatedAt": "2026-12-26T03:30:42.853Z",
   "chips": [
     {
       "id": "chip_f275c359f7",
       "pngFileName": "e1_s1_esquema_ontologia_chip_f275c359f7.png",
       "pngUrl": "https://raw.githubusercontent.com/fotonbit-bridge/foton-bit-bridge/main/foton_bit_foundry/cartridges/e1_s1_esquema_ontologia_chip_f275c359f7.png",
-      "chipName": "Genesis S1 · Ontologia Universal & Orquestração",
+      "chipName": "Foundry E1-S1 · Ontologia 5 Níveis & Protocolo v3.0",
       "stationIndex": 1,
       "stationName": "Estação 1 · Engenharia & Emissão",
       "slotIndex": 1,
       "slotName": "S1 · Esquema & Ontologia",
       "protectionMode": "INTERNAL_LOCKED",
       "actuation": "CONJUNTO",
-      "kitTag": "• KIT_FOUNDRY_GENESIS",
-      "version": 2,
-      "sha256": "6ff85d3258ca5a127458982838e64f4bd32ab43a8b21c8a66fab009eff41ce7a"
+      "kitTag": "KIT_FOUNDRY_CORE",
+      "version": 3,
+      "sha256": "e4403d7b91a4dcb01d73556d338c167c61d85f979d78f380a8ffbe61198a34e6"
     },
     {
       "id": "chip_36e11dded9",
@@ -131,16 +131,16 @@
       "id": "chip_f275c359f7",
       "pngFileName": "e1_s1_esquema_ontologia_chip_f275c359f7.png",
       "pngUrl": "https://raw.githubusercontent.com/fotonbit-bridge/foton-bit-bridge/main/foton_bit_foundry/cartridges/e1_s1_esquema_ontologia_chip_f275c359f7.png",
-      "chipName": "Genesis S1 · Ontologia Universal & Orquestração",
+      "chipName": "Foundry E1-S1 · Ontologia 5 Níveis & Protocolo v3.0",
       "stationIndex": 1,
       "stationName": "Estação 1 · Engenharia & Emissão",
       "slotIndex": 1,
       "slotName": "S1 · Esquema & Ontologia",
       "protectionMode": "INTERNAL_LOCKED",
       "actuation": "CONJUNTO",
-      "kitTag": "• KIT_FOUNDRY_GENESIS",
-      "version": 2,
-      "sha256": "6ff85d3258ca5a127458982838e64f4bd32ab43a8b21c8a66fab009eff41ce7a"
+      "kitTag": "KIT_FOUNDRY_CORE",
+      "version": 3,
+      "sha256": "e4403d7b91a4dcb01d73556d338c167c61d85f979d78f380a8ffbe61198a34e6"
     },
     {
       "id": "chip_36e11dded9",
