@@ -3,7 +3,7 @@
   "foundryId": "FTB-FNDRY-E89FC1629016",
   "appSlug": "foton_bit_foundry",
   "appName": "Foton Bit Foundry",
-  "updatedAt": "2026-12-26T05:49:56.412Z",
+  "updatedAt": "2026-12-26T05:51:09.981Z",
   "chips": [
     {
       "id": "chip_f275c359f7",
@@ -32,14 +32,14 @@
       "protectionMode": "INTERNAL_LOCKED",
       "actuation": "CONJUNTO",
       "kitTag": "KIT_FOUNDRY_CORE",
-      "version": 6,
-      "sha256": "b6f84c92c5f3bd16f126ac28c1368ca56d81e93e1b1085ea11f16d7fab24916b"
+      "version": 7,
+      "sha256": "61b7306943b29744831ecbc37bc04dc8aa3c10bf92785025cedad08bc474d5a9"
     },
     {
       "id": "chip_2e5e317a3d",
       "pngFileName": "e1_s3_ingestao_intercambio_chip_2e5e317a3d.png",
       "pngUrl": "https://raw.githubusercontent.com/fotonbit-bridge/foton-bit-bridge/main/foton_bit_foundry/cartridges/e1_s3_ingestao_intercambio_chip_2e5e317a3d.png",
-      "chipName": "Foundry E1-S3 · Assistente Novo App, Ponte AI Studio & Editor",
+      "chipName": "Foundry E1-S3 · Editor Contextual de Apps, Slots & Cartuchos",
       "stationIndex": 1,
       "stationName": "Estação 1 · Engenharia & Emissão",
       "slotIndex": 3,
@@ -47,8 +47,8 @@
       "protectionMode": "INTERNAL_LOCKED",
       "actuation": "CONJUNTO",
       "kitTag": "KIT_FOUNDRY_CORE",
-      "version": 6,
-      "sha256": "72e7c4b39ed06a9eb9fd4f47e1bfddf2a1bf9b6b8bee2f943aff619276820c79"
+      "version": 7,
+      "sha256": "445394f08401aa86373bf27a4433638b38d5e33435ba5cb5150866410156d01a"
     },
     {
       "id": "chip_138a7b3d08",
@@ -154,14 +154,14 @@
       "protectionMode": "INTERNAL_LOCKED",
       "actuation": "CONJUNTO",
       "kitTag": "KIT_FOUNDRY_CORE",
-      "version": 6,
-      "sha256": "b6f84c92c5f3bd16f126ac28c1368ca56d81e93e1b1085ea11f16d7fab24916b"
+      "version": 7,
+      "sha256": "61b7306943b29744831ecbc37bc04dc8aa3c10bf92785025cedad08bc474d5a9"
     },
     {
       "id": "chip_2e5e317a3d",
       "pngFileName": "e1_s3_ingestao_intercambio_chip_2e5e317a3d.png",
       "pngUrl": "https://raw.githubusercontent.com/fotonbit-bridge/foton-bit-bridge/main/foton_bit_foundry/cartridges/e1_s3_ingestao_intercambio_chip_2e5e317a3d.png",
-      "chipName": "Foundry E1-S3 · Assistente Novo App, Ponte AI Studio & Editor",
+      "chipName": "Foundry E1-S3 · Editor Contextual de Apps, Slots & Cartuchos",
       "stationIndex": 1,
       "stationName": "Estação 1 · Engenharia & Emissão",
       "slotIndex": 3,
@@ -169,8 +169,8 @@
       "protectionMode": "INTERNAL_LOCKED",
       "actuation": "CONJUNTO",
       "kitTag": "KIT_FOUNDRY_CORE",
-      "version": 6,
-      "sha256": "72e7c4b39ed06a9eb9fd4f47e1bfddf2a1bf9b6b8bee2f943aff619276820c79"
+      "version": 7,
+      "sha256": "445394f08401aa86373bf27a4433638b38d5e33435ba5cb5150866410156d01a"
     },
     {
       "id": "chip_138a7b3d08",
