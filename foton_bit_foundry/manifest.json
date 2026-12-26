@@ -17,7 +17,7 @@
     "x": "i4oIIh-89awOD8W-t5_E-TCf3HRz44XgLFp-GM0sa_w",
     "y": "iVe2248m8W1Zsr86UaxiYfIuR6oM8cvEQxW0YLjND-M"
   },
-  "generatedAt": "2026-12-26T06:53:04.043Z",
+  "generatedAt": "2026-12-26T06:53:30.677Z",
   "topology": [
     {
       "id": "st_my4257mg_33b35f33",
@@ -119,7 +119,7 @@
         "x": "i4oIIh-89awOD8W-t5_E-TCf3HRz44XgLFp-GM0sa_w",
         "y": "iVe2248m8W1Zsr86UaxiYfIuR6oM8cvEQxW0YLjND-M"
       },
-      "signatureECDSA": "ZsXqTPtCkQirjc9LOSdgh6fdjHi+/edR9kvZbhUnUFvWIH/83sq0a6cRI7zU0+easTJwwsTkM4Xeei+lKV5WFQ==",
+      "signatureECDSA": "8uOUBiZyaa9p+Ce6rc1Q5CP/JtARdMxpEwAGsBCRiQU2BsMgvPdtOklJpiCx+I6IhVD5nRqxLpKqe8onIFUnQw==",
       "serial": "FTB-FOTONBIT-E1B1S1-V2-5216",
       "updatedAt": "2026-12-26T06:52:22.773Z"
     },
@@ -153,7 +153,7 @@
         "x": "i4oIIh-89awOD8W-t5_E-TCf3HRz44XgLFp-GM0sa_w",
         "y": "iVe2248m8W1Zsr86UaxiYfIuR6oM8cvEQxW0YLjND-M"
       },
-      "signatureECDSA": "Rx2u3EdcB2qsFN5JHR5c5b7oFZglsm2NvbDduXtAkRZhTVNyufnBB3ORe5o72r0oVCeeOFSMPpLOh9+vaQ2Dcw==",
+      "signatureECDSA": "8uKSkt3/EcbuFrGxeRd/k1dmBRke3ilNeNQbFpsWPPihvmJSqc7HMcZHpp97vYdfHHY10hYZEAnh7lKD8uGUOg==",
       "serial": "FTB-FOTONBIT-E1B1S2-V2-E890",
       "updatedAt": "2026-12-26T06:52:57.880Z"
     },
@@ -161,8 +161,8 @@
       "id": "chip_my42bsrf_0b4534e4",
       "pngFileName": "s3_ingestao_intercambio_chip_my42bsrf_0b4534e4.png",
       "pngUrl": "https://raw.githubusercontent.com/fotonbit-bridge/foton-bit-bridge/main/foton_bit_foundry/cartridges/s3_ingestao_intercambio_chip_my42bsrf_0b4534e4.png",
-      "chipName": "Chip 01",
-      "name": "Chip 01",
+      "chipName": "Foundry E1-S3 · Editor Contextual de Apps, Slots & Cartuchos",
+      "name": "Foundry E1-S3 · Editor Contextual de Apps, Slots & Cartuchos",
       "appSlug": "foton_bit_foundry",
       "stationIndex": 1,
       "stationName": "Estacao 1 · Engenharia & Emissao",
@@ -175,8 +175,8 @@
       "actuation": "CONJUNTO",
       "kitTag": null,
       "kit": null,
-      "version": 1,
-      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "version": 2,
+      "sha256": "3a1d657e5751516e321dda4ac485d74c71ab1b4e631a87f520196a7dc2c23b7f",
       "publicKeyJwk": {
         "crv": "P-256",
         "ext": true,
@@ -187,9 +187,9 @@
         "x": "i4oIIh-89awOD8W-t5_E-TCf3HRz44XgLFp-GM0sa_w",
         "y": "iVe2248m8W1Zsr86UaxiYfIuR6oM8cvEQxW0YLjND-M"
       },
-      "signatureECDSA": "+6kcrFYj5h8BVLw+OYOJcqVRibig3pH8osiFa127gmp7wx4bFykCFhTZ1CVuvNtffIUKAHnm4Spzbn2c7j+9eg==",
-      "serial": "FTB-FOTONBIT-E1B1S3-V1-34E4",
-      "updatedAt": "2026-12-26T06:53:03.963Z"
+      "signatureECDSA": "ULwC1pMRchAQGHjQTUN6B54o87hmswBpapPrOk/Yx/FuBIoN3/0vQmTLX9hV2JDdU979+2vUvSOG+uWZhdzP+w==",
+      "serial": "FTB-FOTONBIT-E1B1S3-V2-34E4",
+      "updatedAt": "2026-12-26T06:53:30.103Z"
     }
   ],
   "publishedChips": [
@@ -223,7 +223,7 @@
         "x": "i4oIIh-89awOD8W-t5_E-TCf3HRz44XgLFp-GM0sa_w",
         "y": "iVe2248m8W1Zsr86UaxiYfIuR6oM8cvEQxW0YLjND-M"
       },
-      "signatureECDSA": "ZsXqTPtCkQirjc9LOSdgh6fdjHi+/edR9kvZbhUnUFvWIH/83sq0a6cRI7zU0+easTJwwsTkM4Xeei+lKV5WFQ==",
+      "signatureECDSA": "8uOUBiZyaa9p+Ce6rc1Q5CP/JtARdMxpEwAGsBCRiQU2BsMgvPdtOklJpiCx+I6IhVD5nRqxLpKqe8onIFUnQw==",
       "serial": "FTB-FOTONBIT-E1B1S1-V2-5216",
       "updatedAt": "2026-12-26T06:52:22.773Z"
     },
@@ -257,7 +257,7 @@
         "x": "i4oIIh-89awOD8W-t5_E-TCf3HRz44XgLFp-GM0sa_w",
         "y": "iVe2248m8W1Zsr86UaxiYfIuR6oM8cvEQxW0YLjND-M"
       },
-      "signatureECDSA": "Rx2u3EdcB2qsFN5JHR5c5b7oFZglsm2NvbDduXtAkRZhTVNyufnBB3ORe5o72r0oVCeeOFSMPpLOh9+vaQ2Dcw==",
+      "signatureECDSA": "8uKSkt3/EcbuFrGxeRd/k1dmBRke3ilNeNQbFpsWPPihvmJSqc7HMcZHpp97vYdfHHY10hYZEAnh7lKD8uGUOg==",
       "serial": "FTB-FOTONBIT-E1B1S2-V2-E890",
       "updatedAt": "2026-12-26T06:52:57.880Z"
     },
@@ -265,8 +265,8 @@
       "id": "chip_my42bsrf_0b4534e4",
       "pngFileName": "s3_ingestao_intercambio_chip_my42bsrf_0b4534e4.png",
       "pngUrl": "https://raw.githubusercontent.com/fotonbit-bridge/foton-bit-bridge/main/foton_bit_foundry/cartridges/s3_ingestao_intercambio_chip_my42bsrf_0b4534e4.png",
-      "chipName": "Chip 01",
-      "name": "Chip 01",
+      "chipName": "Foundry E1-S3 · Editor Contextual de Apps, Slots & Cartuchos",
+      "name": "Foundry E1-S3 · Editor Contextual de Apps, Slots & Cartuchos",
       "appSlug": "foton_bit_foundry",
       "stationIndex": 1,
       "stationName": "Estacao 1 · Engenharia & Emissao",
@@ -279,8 +279,8 @@
       "actuation": "CONJUNTO",
       "kitTag": null,
       "kit": null,
-      "version": 1,
-      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "version": 2,
+      "sha256": "3a1d657e5751516e321dda4ac485d74c71ab1b4e631a87f520196a7dc2c23b7f",
       "publicKeyJwk": {
         "crv": "P-256",
         "ext": true,
@@ -291,9 +291,9 @@
         "x": "i4oIIh-89awOD8W-t5_E-TCf3HRz44XgLFp-GM0sa_w",
         "y": "iVe2248m8W1Zsr86UaxiYfIuR6oM8cvEQxW0YLjND-M"
       },
-      "signatureECDSA": "+6kcrFYj5h8BVLw+OYOJcqVRibig3pH8osiFa127gmp7wx4bFykCFhTZ1CVuvNtffIUKAHnm4Spzbn2c7j+9eg==",
-      "serial": "FTB-FOTONBIT-E1B1S3-V1-34E4",
-      "updatedAt": "2026-12-26T06:53:03.963Z"
+      "signatureECDSA": "ULwC1pMRchAQGHjQTUN6B54o87hmswBpapPrOk/Yx/FuBIoN3/0vQmTLX9hV2JDdU979+2vUvSOG+uWZhdzP+w==",
+      "serial": "FTB-FOTONBIT-E1B1S3-V2-34E4",
+      "updatedAt": "2026-12-26T06:53:30.103Z"
     }
   ]
 }
