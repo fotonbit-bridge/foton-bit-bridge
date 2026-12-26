@@ -3,22 +3,22 @@
   "foundryId": "FTB-FNDRY-E89FC1629016",
   "appSlug": "foton_bit_foundry",
   "appName": "Foton Bit Foundry",
-  "updatedAt": "2026-12-26T03:11:05.705Z",
+  "updatedAt": "2026-12-26T03:17:25.530Z",
   "chips": [
     {
       "id": "chip_f275c359f7",
       "pngFileName": "e1_s1_esquema_ontologia_chip_f275c359f7.png",
       "pngUrl": "https://raw.githubusercontent.com/fotonbit-bridge/foton-bit-bridge/main/foton_bit_foundry/cartridges/e1_s1_esquema_ontologia_chip_f275c359f7.png",
-      "chipName": "Ontologia Foundry · 5 Níveis & Protocolo v3.0",
+      "chipName": "Genesis S1 · Ontologia Universal & Orquestração",
       "stationIndex": 1,
       "stationName": "Estação 1 · Engenharia & Emissão",
       "slotIndex": 1,
       "slotName": "S1 · Esquema & Ontologia",
       "protectionMode": "INTERNAL_LOCKED",
       "actuation": "CONJUNTO",
-      "kitTag": "KIT_FOUNDRY_CORE",
-      "version": 1,
-      "sha256": "9c6b6a4047297d31d56e2088e6ecc6b0c080d9b1d16519969aeabf11744375dc"
+      "kitTag": "• KIT_FOUNDRY_GENESIS",
+      "version": 2,
+      "sha256": "6ff85d3258ca5a127458982838e64f4bd32ab43a8b21c8a66fab009eff41ce7a"
     },
     {
       "id": "chip_36e11dded9",
@@ -131,16 +131,16 @@
       "id": "chip_f275c359f7",
       "pngFileName": "e1_s1_esquema_ontologia_chip_f275c359f7.png",
       "pngUrl": "https://raw.githubusercontent.com/fotonbit-bridge/foton-bit-bridge/main/foton_bit_foundry/cartridges/e1_s1_esquema_ontologia_chip_f275c359f7.png",
-      "chipName": "Ontologia Foundry · 5 Níveis & Protocolo v3.0",
+      "chipName": "Genesis S1 · Ontologia Universal & Orquestração",
       "stationIndex": 1,
       "stationName": "Estação 1 · Engenharia & Emissão",
       "slotIndex": 1,
       "slotName": "S1 · Esquema & Ontologia",
       "protectionMode": "INTERNAL_LOCKED",
       "actuation": "CONJUNTO",
-      "kitTag": "KIT_FOUNDRY_CORE",
-      "version": 1,
-      "sha256": "9c6b6a4047297d31d56e2088e6ecc6b0c080d9b1d16519969aeabf11744375dc"
+      "kitTag": "• KIT_FOUNDRY_GENESIS",
+      "version": 2,
+      "sha256": "6ff85d3258ca5a127458982838e64f4bd32ab43a8b21c8a66fab009eff41ce7a"
     },
     {
       "id": "chip_36e11dded9",
