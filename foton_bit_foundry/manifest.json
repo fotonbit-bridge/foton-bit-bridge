@@ -3,7 +3,7 @@
   "foundryId": "FTB-FNDRY-E89FC1629016",
   "appSlug": "foton_bit_foundry",
   "appName": "Foton Bit Foundry",
-  "updatedAt": "2026-12-26T05:30:46.633Z",
+  "updatedAt": "2026-12-26T05:49:56.412Z",
   "chips": [
     {
       "id": "chip_f275c359f7",
@@ -17,8 +17,8 @@
       "protectionMode": "INTERNAL_LOCKED",
       "actuation": "CONJUNTO",
       "kitTag": "KIT_FOUNDRY_CORE",
-      "version": 7,
-      "sha256": "76349185d682d1bcd22ff8fd5e5480f95a2b39642490f664b0db4d86c1b90b9b"
+      "version": 8,
+      "sha256": "2595cd3fc462872245ef99d7fe20af8182a24f4c21bab239e93a536fef615738"
     },
     {
       "id": "chip_36e11dded9",
@@ -32,8 +32,8 @@
       "protectionMode": "INTERNAL_LOCKED",
       "actuation": "CONJUNTO",
       "kitTag": "KIT_FOUNDRY_CORE",
-      "version": 5,
-      "sha256": "338ef61820771bc0a892c7d617ea88dd0f8d61eb4d3c8438baee152683104cbe"
+      "version": 6,
+      "sha256": "b6f84c92c5f3bd16f126ac28c1368ca56d81e93e1b1085ea11f16d7fab24916b"
     },
     {
       "id": "chip_2e5e317a3d",
@@ -47,8 +47,8 @@
       "protectionMode": "INTERNAL_LOCKED",
       "actuation": "CONJUNTO",
       "kitTag": "KIT_FOUNDRY_CORE",
-      "version": 5,
-      "sha256": "0054e58d34f212ac171d3011c3871d30c52a4cc1e12d8ae96044a46606ae3c9c"
+      "version": 6,
+      "sha256": "72e7c4b39ed06a9eb9fd4f47e1bfddf2a1bf9b6b8bee2f943aff619276820c79"
     },
     {
       "id": "chip_138a7b3d08",
@@ -139,8 +139,8 @@
       "protectionMode": "INTERNAL_LOCKED",
       "actuation": "CONJUNTO",
       "kitTag": "KIT_FOUNDRY_CORE",
-      "version": 7,
-      "sha256": "76349185d682d1bcd22ff8fd5e5480f95a2b39642490f664b0db4d86c1b90b9b"
+      "version": 8,
+      "sha256": "2595cd3fc462872245ef99d7fe20af8182a24f4c21bab239e93a536fef615738"
     },
     {
       "id": "chip_36e11dded9",
@@ -154,8 +154,8 @@
       "protectionMode": "INTERNAL_LOCKED",
       "actuation": "CONJUNTO",
       "kitTag": "KIT_FOUNDRY_CORE",
-      "version": 5,
-      "sha256": "338ef61820771bc0a892c7d617ea88dd0f8d61eb4d3c8438baee152683104cbe"
+      "version": 6,
+      "sha256": "b6f84c92c5f3bd16f126ac28c1368ca56d81e93e1b1085ea11f16d7fab24916b"
     },
     {
       "id": "chip_2e5e317a3d",
@@ -169,8 +169,8 @@
       "protectionMode": "INTERNAL_LOCKED",
       "actuation": "CONJUNTO",
       "kitTag": "KIT_FOUNDRY_CORE",
-      "version": 5,
-      "sha256": "0054e58d34f212ac171d3011c3871d30c52a4cc1e12d8ae96044a46606ae3c9c"
+      "version": 6,
+      "sha256": "72e7c4b39ed06a9eb9fd4f47e1bfddf2a1bf9b6b8bee2f943aff619276820c79"
     },
     {
       "id": "chip_138a7b3d08",
