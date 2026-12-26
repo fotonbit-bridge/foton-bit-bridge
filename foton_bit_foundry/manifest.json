@@ -17,7 +17,7 @@
     "x": "i4oIIh-89awOD8W-t5_E-TCf3HRz44XgLFp-GM0sa_w",
     "y": "iVe2248m8W1Zsr86UaxiYfIuR6oM8cvEQxW0YLjND-M"
   },
-  "generatedAt": "2026-12-26T06:55:47.454Z",
+  "generatedAt": "2026-12-26T06:56:01.714Z",
   "topology": [
     {
       "id": "st_my4257mg_33b35f33",
@@ -119,7 +119,7 @@
         "x": "i4oIIh-89awOD8W-t5_E-TCf3HRz44XgLFp-GM0sa_w",
         "y": "iVe2248m8W1Zsr86UaxiYfIuR6oM8cvEQxW0YLjND-M"
       },
-      "signatureECDSA": "ev7NU9SeMWE4fehohhB6i3sdjguo9Hvovd2gZ6Z1eQWPX6HIwNCv8FUH2jCF59bTua/AmXGOHukjmJMRfktiUQ==",
+      "signatureECDSA": "gdpXEdaBzYgxE80Uis+VoxZSzxaZT4or5wawfacAhlKxMmCRbEPFwFwiy8a+LAP51XX4fTgPA5Hf46gk22chhQ==",
       "serial": "FTB-FOTONBIT-E1B1S1-V2-5216",
       "updatedAt": "2026-12-26T06:52:22.773Z"
     },
@@ -153,7 +153,7 @@
         "x": "i4oIIh-89awOD8W-t5_E-TCf3HRz44XgLFp-GM0sa_w",
         "y": "iVe2248m8W1Zsr86UaxiYfIuR6oM8cvEQxW0YLjND-M"
       },
-      "signatureECDSA": "5iaqiqk04aXqptbfbq4rGOrAPMHPz80aiH2uZ+BZvVzEt+/B0rmadtgBaBAlpA9uui9L5Vk30xcpTxP2kr93XQ==",
+      "signatureECDSA": "AUVf2TM9MKKL13+dVbwJ5uk+LXS2XId74+TutnlabGwTx4VILBL0imCZ8zIq+1v1P40tEmxGEMBipLng1+Q+Jw==",
       "serial": "FTB-FOTONBIT-E1B1S2-V2-E890",
       "updatedAt": "2026-12-26T06:52:57.880Z"
     },
@@ -187,7 +187,7 @@
         "x": "i4oIIh-89awOD8W-t5_E-TCf3HRz44XgLFp-GM0sa_w",
         "y": "iVe2248m8W1Zsr86UaxiYfIuR6oM8cvEQxW0YLjND-M"
       },
-      "signatureECDSA": "Dty60XOb7yygZmpXAlqoPsUWiIxWW8Nvt9TlG7SFV5tv2XUkDRkQcSORNj4ro/cnwcYjNRqStes/zWpR9igQGw==",
+      "signatureECDSA": "DlELhdhzx4b5RC1jmFcrMVHNehb7WzUEwIaQ1HmIBOsgysnpE+5+CgRC03p1Z73gz8C2YnrTdFvT8M2uErXXkg==",
       "serial": "FTB-FOTONBIT-E1B1S3-V2-34E4",
       "updatedAt": "2026-12-26T06:53:30.103Z"
     },
@@ -221,7 +221,7 @@
         "x": "i4oIIh-89awOD8W-t5_E-TCf3HRz44XgLFp-GM0sa_w",
         "y": "iVe2248m8W1Zsr86UaxiYfIuR6oM8cvEQxW0YLjND-M"
       },
-      "signatureECDSA": "V9b/8fDqzVqYygPOM8qAPO5aX2UXh3WIugNEeuMzrpxfVc4X44oOa8JtFt4IPkj06b9XsWY9nlUqEVZyYlll3w==",
+      "signatureECDSA": "mr5Pqo1MCuTeDFDNV7bu9ToWTN0JsNe/TpAJcTFtZNi+R79sDnkG4+kmrk4VesWY06MaX1y2W2A2OfKrK3ZTiw==",
       "serial": "FTB-FOTONBIT-E1B1S4-V2-78B0",
       "updatedAt": "2026-12-26T06:53:58.175Z"
     },
@@ -255,7 +255,7 @@
         "x": "i4oIIh-89awOD8W-t5_E-TCf3HRz44XgLFp-GM0sa_w",
         "y": "iVe2248m8W1Zsr86UaxiYfIuR6oM8cvEQxW0YLjND-M"
       },
-      "signatureECDSA": "sxzUe0whZT2uLG3VZkMXNyE/78EsW7puIfpCKYzpMyhNT9LYHwhWmSOWNX1oKsda7PDzI5+BPv3/4k3op7f1+g==",
+      "signatureECDSA": "+XjkD/1jcRWMZb5kymd0m9V8qDEWqSgtOVFRtdBFiU0HichIRXW4biW+V0WuppNqWxZzh9u7BALoMHAYX1QBoA==",
       "serial": "FTB-FOTONBIT-E2B1S1-V2-648D",
       "updatedAt": "2026-12-26T06:54:29.811Z"
     },
@@ -289,7 +289,7 @@
         "x": "i4oIIh-89awOD8W-t5_E-TCf3HRz44XgLFp-GM0sa_w",
         "y": "iVe2248m8W1Zsr86UaxiYfIuR6oM8cvEQxW0YLjND-M"
       },
-      "signatureECDSA": "snr3tx5RLR7MY+n/giU6DqtA2iRlbMpmZdeW3Wn9s16ZTph6Cs0BGSn40mmb5sIaVWa05ftnpnTosdBleZWXlQ==",
+      "signatureECDSA": "GmXq3N6V+n1tvYMVABH85u94ecrqVUyyZOZVAc+O0R1X0mCEyG93ajL4jqPf5xihVA8AnPEQDU+3hjQ0TnNY9g==",
       "serial": "FTB-FOTONBIT-E2B1S2-V2-EC5A",
       "updatedAt": "2026-12-26T06:54:55.915Z"
     },
@@ -323,7 +323,7 @@
         "x": "i4oIIh-89awOD8W-t5_E-TCf3HRz44XgLFp-GM0sa_w",
         "y": "iVe2248m8W1Zsr86UaxiYfIuR6oM8cvEQxW0YLjND-M"
       },
-      "signatureECDSA": "y/FaO2n3D2DzMe9ImdjyaNtgloEFUdGcreB0dTL9XG/xd5k3+K6LGAbWsw1WT9ZxBIyYAUNZbif61xEsAMlONg==",
+      "signatureECDSA": "ZF3s5XUNa9rsO8n7lkCrmtiCWu/Z1Wc7+9Wun1oMU3ZcCQIf5LhHBrKXv0HwCsaqHY/WK0ceNHSjcX/OjGYxBg==",
       "serial": "FTB-FOTONBIT-E2B1S3-V2-2E53",
       "updatedAt": "2026-12-26T06:55:29.462Z"
     },
@@ -331,8 +331,8 @@
       "id": "chip_my42favh_fa434801",
       "pngFileName": "s4_painel_cofre_ledger_chip_my42favh_fa434801.png",
       "pngUrl": "https://raw.githubusercontent.com/fotonbit-bridge/foton-bit-bridge/main/foton_bit_foundry/cartridges/s4_painel_cofre_ledger_chip_my42favh_fa434801.png",
-      "chipName": "Chip 01",
-      "name": "Chip 01",
+      "chipName": "Foundry E2-S4 · Painel Reconstrução Autônoma, Blueprints & Ledger",
+      "name": "Foundry E2-S4 · Painel Reconstrução Autônoma, Blueprints & Ledger",
       "appSlug": "foton_bit_foundry",
       "stationIndex": 2,
       "stationName": "Estacao 2 · Cofre & Distribuicao",
@@ -345,8 +345,8 @@
       "actuation": "CONJUNTO",
       "kitTag": null,
       "kit": null,
-      "version": 1,
-      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "version": 2,
+      "sha256": "4980fa02fdde687f01df0fb029d4f7a0f55aff8705b6d586353885f3df50d2a0",
       "publicKeyJwk": {
         "crv": "P-256",
         "ext": true,
@@ -357,9 +357,9 @@
         "x": "i4oIIh-89awOD8W-t5_E-TCf3HRz44XgLFp-GM0sa_w",
         "y": "iVe2248m8W1Zsr86UaxiYfIuR6oM8cvEQxW0YLjND-M"
       },
-      "signatureECDSA": "WkHXWOudQBVf5GtSae8SZDHFpIJFCbQPGcWaKScPYgvhexd9NqWxfb8dh4H76A11fe27qe7577m4oGpwIExBbA==",
-      "serial": "FTB-FOTONBIT-E2B1S4-V1-4801",
-      "updatedAt": "2026-12-26T06:55:47.405Z"
+      "signatureECDSA": "ULNj1I3hqsG30kIt+PtR3AAnq+oadJBzJys9zmyeroaRqKGrYeckEbajf+hqAh8aAJaA24MDOC+JKecjURAnjQ==",
+      "serial": "FTB-FOTONBIT-E2B1S4-V2-4801",
+      "updatedAt": "2026-12-26T06:56:01.363Z"
     }
   ],
   "publishedChips": [
@@ -393,7 +393,7 @@
         "x": "i4oIIh-89awOD8W-t5_E-TCf3HRz44XgLFp-GM0sa_w",
         "y": "iVe2248m8W1Zsr86UaxiYfIuR6oM8cvEQxW0YLjND-M"
       },
-      "signatureECDSA": "ev7NU9SeMWE4fehohhB6i3sdjguo9Hvovd2gZ6Z1eQWPX6HIwNCv8FUH2jCF59bTua/AmXGOHukjmJMRfktiUQ==",
+      "signatureECDSA": "gdpXEdaBzYgxE80Uis+VoxZSzxaZT4or5wawfacAhlKxMmCRbEPFwFwiy8a+LAP51XX4fTgPA5Hf46gk22chhQ==",
       "serial": "FTB-FOTONBIT-E1B1S1-V2-5216",
       "updatedAt": "2026-12-26T06:52:22.773Z"
     },
@@ -427,7 +427,7 @@
         "x": "i4oIIh-89awOD8W-t5_E-TCf3HRz44XgLFp-GM0sa_w",
         "y": "iVe2248m8W1Zsr86UaxiYfIuR6oM8cvEQxW0YLjND-M"
       },
-      "signatureECDSA": "5iaqiqk04aXqptbfbq4rGOrAPMHPz80aiH2uZ+BZvVzEt+/B0rmadtgBaBAlpA9uui9L5Vk30xcpTxP2kr93XQ==",
+      "signatureECDSA": "AUVf2TM9MKKL13+dVbwJ5uk+LXS2XId74+TutnlabGwTx4VILBL0imCZ8zIq+1v1P40tEmxGEMBipLng1+Q+Jw==",
       "serial": "FTB-FOTONBIT-E1B1S2-V2-E890",
       "updatedAt": "2026-12-26T06:52:57.880Z"
     },
@@ -461,7 +461,7 @@
         "x": "i4oIIh-89awOD8W-t5_E-TCf3HRz44XgLFp-GM0sa_w",
         "y": "iVe2248m8W1Zsr86UaxiYfIuR6oM8cvEQxW0YLjND-M"
       },
-      "signatureECDSA": "Dty60XOb7yygZmpXAlqoPsUWiIxWW8Nvt9TlG7SFV5tv2XUkDRkQcSORNj4ro/cnwcYjNRqStes/zWpR9igQGw==",
+      "signatureECDSA": "DlELhdhzx4b5RC1jmFcrMVHNehb7WzUEwIaQ1HmIBOsgysnpE+5+CgRC03p1Z73gz8C2YnrTdFvT8M2uErXXkg==",
       "serial": "FTB-FOTONBIT-E1B1S3-V2-34E4",
       "updatedAt": "2026-12-26T06:53:30.103Z"
     },
@@ -495,7 +495,7 @@
         "x": "i4oIIh-89awOD8W-t5_E-TCf3HRz44XgLFp-GM0sa_w",
         "y": "iVe2248m8W1Zsr86UaxiYfIuR6oM8cvEQxW0YLjND-M"
       },
-      "signatureECDSA": "V9b/8fDqzVqYygPOM8qAPO5aX2UXh3WIugNEeuMzrpxfVc4X44oOa8JtFt4IPkj06b9XsWY9nlUqEVZyYlll3w==",
+      "signatureECDSA": "mr5Pqo1MCuTeDFDNV7bu9ToWTN0JsNe/TpAJcTFtZNi+R79sDnkG4+kmrk4VesWY06MaX1y2W2A2OfKrK3ZTiw==",
       "serial": "FTB-FOTONBIT-E1B1S4-V2-78B0",
       "updatedAt": "2026-12-26T06:53:58.175Z"
     },
@@ -529,7 +529,7 @@
         "x": "i4oIIh-89awOD8W-t5_E-TCf3HRz44XgLFp-GM0sa_w",
         "y": "iVe2248m8W1Zsr86UaxiYfIuR6oM8cvEQxW0YLjND-M"
       },
-      "signatureECDSA": "sxzUe0whZT2uLG3VZkMXNyE/78EsW7puIfpCKYzpMyhNT9LYHwhWmSOWNX1oKsda7PDzI5+BPv3/4k3op7f1+g==",
+      "signatureECDSA": "+XjkD/1jcRWMZb5kymd0m9V8qDEWqSgtOVFRtdBFiU0HichIRXW4biW+V0WuppNqWxZzh9u7BALoMHAYX1QBoA==",
       "serial": "FTB-FOTONBIT-E2B1S1-V2-648D",
       "updatedAt": "2026-12-26T06:54:29.811Z"
     },
@@ -563,7 +563,7 @@
         "x": "i4oIIh-89awOD8W-t5_E-TCf3HRz44XgLFp-GM0sa_w",
         "y": "iVe2248m8W1Zsr86UaxiYfIuR6oM8cvEQxW0YLjND-M"
       },
-      "signatureECDSA": "snr3tx5RLR7MY+n/giU6DqtA2iRlbMpmZdeW3Wn9s16ZTph6Cs0BGSn40mmb5sIaVWa05ftnpnTosdBleZWXlQ==",
+      "signatureECDSA": "GmXq3N6V+n1tvYMVABH85u94ecrqVUyyZOZVAc+O0R1X0mCEyG93ajL4jqPf5xihVA8AnPEQDU+3hjQ0TnNY9g==",
       "serial": "FTB-FOTONBIT-E2B1S2-V2-EC5A",
       "updatedAt": "2026-12-26T06:54:55.915Z"
     },
@@ -597,7 +597,7 @@
         "x": "i4oIIh-89awOD8W-t5_E-TCf3HRz44XgLFp-GM0sa_w",
         "y": "iVe2248m8W1Zsr86UaxiYfIuR6oM8cvEQxW0YLjND-M"
       },
-      "signatureECDSA": "y/FaO2n3D2DzMe9ImdjyaNtgloEFUdGcreB0dTL9XG/xd5k3+K6LGAbWsw1WT9ZxBIyYAUNZbif61xEsAMlONg==",
+      "signatureECDSA": "ZF3s5XUNa9rsO8n7lkCrmtiCWu/Z1Wc7+9Wun1oMU3ZcCQIf5LhHBrKXv0HwCsaqHY/WK0ceNHSjcX/OjGYxBg==",
       "serial": "FTB-FOTONBIT-E2B1S3-V2-2E53",
       "updatedAt": "2026-12-26T06:55:29.462Z"
     },
@@ -605,8 +605,8 @@
       "id": "chip_my42favh_fa434801",
       "pngFileName": "s4_painel_cofre_ledger_chip_my42favh_fa434801.png",
       "pngUrl": "https://raw.githubusercontent.com/fotonbit-bridge/foton-bit-bridge/main/foton_bit_foundry/cartridges/s4_painel_cofre_ledger_chip_my42favh_fa434801.png",
-      "chipName": "Chip 01",
-      "name": "Chip 01",
+      "chipName": "Foundry E2-S4 · Painel Reconstrução Autônoma, Blueprints & Ledger",
+      "name": "Foundry E2-S4 · Painel Reconstrução Autônoma, Blueprints & Ledger",
       "appSlug": "foton_bit_foundry",
       "stationIndex": 2,
       "stationName": "Estacao 2 · Cofre & Distribuicao",
@@ -619,8 +619,8 @@
       "actuation": "CONJUNTO",
       "kitTag": null,
       "kit": null,
-      "version": 1,
-      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "version": 2,
+      "sha256": "4980fa02fdde687f01df0fb029d4f7a0f55aff8705b6d586353885f3df50d2a0",
       "publicKeyJwk": {
         "crv": "P-256",
         "ext": true,
@@ -631,9 +631,9 @@
         "x": "i4oIIh-89awOD8W-t5_E-TCf3HRz44XgLFp-GM0sa_w",
         "y": "iVe2248m8W1Zsr86UaxiYfIuR6oM8cvEQxW0YLjND-M"
       },
-      "signatureECDSA": "WkHXWOudQBVf5GtSae8SZDHFpIJFCbQPGcWaKScPYgvhexd9NqWxfb8dh4H76A11fe27qe7577m4oGpwIExBbA==",
-      "serial": "FTB-FOTONBIT-E2B1S4-V1-4801",
-      "updatedAt": "2026-12-26T06:55:47.405Z"
+      "signatureECDSA": "ULNj1I3hqsG30kIt+PtR3AAnq+oadJBzJys9zmyeroaRqKGrYeckEbajf+hqAh8aAJaA24MDOC+JKecjURAnjQ==",
+      "serial": "FTB-FOTONBIT-E2B1S4-V2-4801",
+      "updatedAt": "2026-12-26T06:56:01.363Z"
     }
   ]
 }
