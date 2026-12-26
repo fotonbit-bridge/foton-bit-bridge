@@ -3,7 +3,7 @@
   "foundryId": "FTB-FNDRY-E89FC1629016",
   "appSlug": "foton_bit_foundry",
   "appName": "Foton Bit Foundry",
-  "updatedAt": "2026-12-26T05:05:58.318Z",
+  "updatedAt": "2026-12-26T05:07:38.389Z",
   "chips": [
     {
       "id": "chip_f275c359f7",
@@ -39,7 +39,7 @@
       "id": "chip_2e5e317a3d",
       "pngFileName": "e1_s3_ingestao_intercambio_chip_2e5e317a3d.png",
       "pngUrl": "https://raw.githubusercontent.com/fotonbit-bridge/foton-bit-bridge/main/foton_bit_foundry/cartridges/e1_s3_ingestao_intercambio_chip_2e5e317a3d.png",
-      "chipName": "Foundry E1-S3 · Forja de Apps, Topologia & Emissão de Chips",
+      "chipName": "Foundry E1-S3 · Assistente Novo App, Ponte AI Studio & Editor",
       "stationIndex": 1,
       "stationName": "Estação 1 · Engenharia & Emissão",
       "slotIndex": 3,
@@ -47,8 +47,8 @@
       "protectionMode": "INTERNAL_LOCKED",
       "actuation": "CONJUNTO",
       "kitTag": "KIT_FOUNDRY_CORE",
-      "version": 3,
-      "sha256": "81f2cfc59006e6157faf11c82ca747f2b988feda3d6557c46549e98273ba6d2e"
+      "version": 4,
+      "sha256": "f019b940a55ff2e59362a69cce365385b2add342db30cdca290ddb48e31b2553"
     },
     {
       "id": "chip_138a7b3d08",
@@ -99,7 +99,7 @@
       "id": "chip_3a8a8f132a",
       "pngFileName": "e2_s3_importar_compartilhar_pacotes_chip_3a8a8f132a.png",
       "pngUrl": "https://raw.githubusercontent.com/fotonbit-bridge/foton-bit-bridge/main/foton_bit_foundry/cartridges/e2_s3_importar_compartilhar_pacotes_chip_3a8a8f132a.png",
-      "chipName": "Foundry E2-S3 · Registro de Ponte GitHub CDN & Recibos ACK",
+      "chipName": "Foundry E1-S4 · Painel Forja & Disco RGB (Sem Palco 2D/3D)",
       "stationIndex": 2,
       "stationName": "Estação 2 · Cofre & Distribuição",
       "slotIndex": 3,
@@ -107,8 +107,8 @@
       "protectionMode": "INTERNAL_LOCKED",
       "actuation": "CONJUNTO",
       "kitTag": "KIT_FOUNDRY_VAULT",
-      "version": 3,
-      "sha256": "3de905fe02f426755d176d65dca0c67ec985de947e15392abc59062e2d360da1"
+      "version": 4,
+      "sha256": "ddafa1ad7cecf441e63fa684b63313a1a27b424cfceb3d7681560357fd8def33"
     },
     {
       "id": "chip_7b2368a39f",
@@ -161,7 +161,7 @@
       "id": "chip_2e5e317a3d",
       "pngFileName": "e1_s3_ingestao_intercambio_chip_2e5e317a3d.png",
       "pngUrl": "https://raw.githubusercontent.com/fotonbit-bridge/foton-bit-bridge/main/foton_bit_foundry/cartridges/e1_s3_ingestao_intercambio_chip_2e5e317a3d.png",
-      "chipName": "Foundry E1-S3 · Forja de Apps, Topologia & Emissão de Chips",
+      "chipName": "Foundry E1-S3 · Assistente Novo App, Ponte AI Studio & Editor",
       "stationIndex": 1,
       "stationName": "Estação 1 · Engenharia & Emissão",
       "slotIndex": 3,
@@ -169,8 +169,8 @@
       "protectionMode": "INTERNAL_LOCKED",
       "actuation": "CONJUNTO",
       "kitTag": "KIT_FOUNDRY_CORE",
-      "version": 3,
-      "sha256": "81f2cfc59006e6157faf11c82ca747f2b988feda3d6557c46549e98273ba6d2e"
+      "version": 4,
+      "sha256": "f019b940a55ff2e59362a69cce365385b2add342db30cdca290ddb48e31b2553"
     },
     {
       "id": "chip_138a7b3d08",
@@ -221,7 +221,7 @@
       "id": "chip_3a8a8f132a",
       "pngFileName": "e2_s3_importar_compartilhar_pacotes_chip_3a8a8f132a.png",
       "pngUrl": "https://raw.githubusercontent.com/fotonbit-bridge/foton-bit-bridge/main/foton_bit_foundry/cartridges/e2_s3_importar_compartilhar_pacotes_chip_3a8a8f132a.png",
-      "chipName": "Foundry E2-S3 · Registro de Ponte GitHub CDN & Recibos ACK",
+      "chipName": "Foundry E1-S4 · Painel Forja & Disco RGB (Sem Palco 2D/3D)",
       "stationIndex": 2,
       "stationName": "Estação 2 · Cofre & Distribuição",
       "slotIndex": 3,
@@ -229,8 +229,8 @@
       "protectionMode": "INTERNAL_LOCKED",
       "actuation": "CONJUNTO",
       "kitTag": "KIT_FOUNDRY_VAULT",
-      "version": 3,
-      "sha256": "3de905fe02f426755d176d65dca0c67ec985de947e15392abc59062e2d360da1"
+      "version": 4,
+      "sha256": "ddafa1ad7cecf441e63fa684b63313a1a27b424cfceb3d7681560357fd8def33"
     },
     {
       "id": "chip_7b2368a39f",
