@@ -3,7 +3,7 @@
   "foundryId": "FTB-FNDRY-E89FC1629016",
   "appSlug": "foton_bit_foundry",
   "appName": "Foton Bit Foundry",
-  "updatedAt": "2026-12-26T05:53:47.749Z",
+  "updatedAt": "2026-12-26T05:54:52.004Z",
   "chips": [
     {
       "id": "chip_f275c359f7",
@@ -107,8 +107,8 @@
       "protectionMode": "INTERNAL_LOCKED",
       "actuation": "CONJUNTO",
       "kitTag": "KIT_FOUNDRY_VAULT",
-      "version": 6,
-      "sha256": "320dc1b92e14d8e0657e73dfb84a9395584bd7c652138ee00053acf621690b4f"
+      "version": 7,
+      "sha256": "9386196e2770f55895bff19cabe3d02d22fca86006ea137637a90a4445562abd"
     },
     {
       "id": "chip_7b2368a39f",
@@ -229,8 +229,8 @@
       "protectionMode": "INTERNAL_LOCKED",
       "actuation": "CONJUNTO",
       "kitTag": "KIT_FOUNDRY_VAULT",
-      "version": 6,
-      "sha256": "320dc1b92e14d8e0657e73dfb84a9395584bd7c652138ee00053acf621690b4f"
+      "version": 7,
+      "sha256": "9386196e2770f55895bff19cabe3d02d22fca86006ea137637a90a4445562abd"
     },
     {
       "id": "chip_7b2368a39f",
