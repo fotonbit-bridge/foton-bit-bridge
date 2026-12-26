@@ -17,7 +17,7 @@
     "x": "i4oIIh-89awOD8W-t5_E-TCf3HRz44XgLFp-GM0sa_w",
     "y": "iVe2248m8W1Zsr86UaxiYfIuR6oM8cvEQxW0YLjND-M"
   },
-  "generatedAt": "2026-12-26T06:54:30.305Z",
+  "generatedAt": "2026-12-26T06:54:35.121Z",
   "topology": [
     {
       "id": "st_my4257mg_33b35f33",
@@ -119,7 +119,7 @@
         "x": "i4oIIh-89awOD8W-t5_E-TCf3HRz44XgLFp-GM0sa_w",
         "y": "iVe2248m8W1Zsr86UaxiYfIuR6oM8cvEQxW0YLjND-M"
       },
-      "signatureECDSA": "ZEyJ9ifQLL+BWcrQyHvBZrLaZl41l8qzKnlJIVk8V8qq6Zkegc3E7fhyODANj816HjauCG9IoZmODAi997TAVQ==",
+      "signatureECDSA": "G5XqibCQN+xoCPXlI4efA/3UZGAs6VL5Rx+9XL3zsny3nh6mpuQL8UkOt8tE6plHi9rvncbMos66qLVSplByUA==",
       "serial": "FTB-FOTONBIT-E1B1S1-V2-5216",
       "updatedAt": "2026-12-26T06:52:22.773Z"
     },
@@ -153,7 +153,7 @@
         "x": "i4oIIh-89awOD8W-t5_E-TCf3HRz44XgLFp-GM0sa_w",
         "y": "iVe2248m8W1Zsr86UaxiYfIuR6oM8cvEQxW0YLjND-M"
       },
-      "signatureECDSA": "UuPJqtfGKwcnsnNgHmbmFNwM2kb0WmXKhAqs+p9ZEwEuStcdnob6RR4d2fKHJKc6utcvo4o7Df5OkfNj5vlxwQ==",
+      "signatureECDSA": "fCWwu5NLJgbeWgHEqb1sKYAf8Q/JA/5khP0AreRcwwsas+Z2o/tfAOOIihdS/qGWSykILlC+CoFmsFrriXkt8A==",
       "serial": "FTB-FOTONBIT-E1B1S2-V2-E890",
       "updatedAt": "2026-12-26T06:52:57.880Z"
     },
@@ -187,7 +187,7 @@
         "x": "i4oIIh-89awOD8W-t5_E-TCf3HRz44XgLFp-GM0sa_w",
         "y": "iVe2248m8W1Zsr86UaxiYfIuR6oM8cvEQxW0YLjND-M"
       },
-      "signatureECDSA": "0SS3APyTaJyKwtdQHaZWNLEfwJuGrNB4BVNxKVJErxSvji4/lEj2Wy/W0X+/JjkRZz0HjYHlWsEWBbUdbgnCDQ==",
+      "signatureECDSA": "RIv7L4OsX66dRuvJoxgSHvOo+flGkzcta8h7dXXfcrIuNVk4QstUyEmEy7zQJB64ACGSVC9vqFYE1yow3XdxnA==",
       "serial": "FTB-FOTONBIT-E1B1S3-V2-34E4",
       "updatedAt": "2026-12-26T06:53:30.103Z"
     },
@@ -221,7 +221,7 @@
         "x": "i4oIIh-89awOD8W-t5_E-TCf3HRz44XgLFp-GM0sa_w",
         "y": "iVe2248m8W1Zsr86UaxiYfIuR6oM8cvEQxW0YLjND-M"
       },
-      "signatureECDSA": "nNbDVKjOj04DhLgihzOYoarJzqGLqNwNQBJCRMbBAH1RC1+aLrrapnfdUyYs4ITRyhRL+4bFGpBwxXVGIHTW4Q==",
+      "signatureECDSA": "8V3YKex59VVr6Q7scd+etsryiPRdmAOTPLQkNxhODf/X68mvzoCAIWH8DlJSPqckbPb3kh5HoFw6HQZ0+4CYXw==",
       "serial": "FTB-FOTONBIT-E1B1S4-V2-78B0",
       "updatedAt": "2026-12-26T06:53:58.175Z"
     },
@@ -255,9 +255,43 @@
         "x": "i4oIIh-89awOD8W-t5_E-TCf3HRz44XgLFp-GM0sa_w",
         "y": "iVe2248m8W1Zsr86UaxiYfIuR6oM8cvEQxW0YLjND-M"
       },
-      "signatureECDSA": "obYoYfCufZnf7jDF+EbCJckLIL7H76ZTMNvt9xZs7ruNrFpbWRCUwTxoj4TvSjamS2GhVrr46OyxsRr6L+JC0w==",
+      "signatureECDSA": "jTVTEZdk9QLu5xU2zlfuZhe7DUVJOjur1K+hcZz0MZKaz8v00qWjziCCPFwPmRzQYHd+/6QuSKI0O3MruWyLNw==",
       "serial": "FTB-FOTONBIT-E2B1S1-V2-648D",
       "updatedAt": "2026-12-26T06:54:29.811Z"
+    },
+    {
+      "id": "chip_my42dr1x_21f1ec5a",
+      "pngFileName": "s2_motor_ponte_reconstrucao_chip_my42dr1x_21f1ec5a.png",
+      "pngUrl": "https://raw.githubusercontent.com/fotonbit-bridge/foton-bit-bridge/main/foton_bit_foundry/cartridges/s2_motor_ponte_reconstrucao_chip_my42dr1x_21f1ec5a.png",
+      "chipName": "Chip 01",
+      "name": "Chip 01",
+      "appSlug": "foton_bit_foundry",
+      "stationIndex": 2,
+      "stationName": "Estacao 2 · Cofre & Distribuicao",
+      "busIndex": 1,
+      "busName": "Barramento 01-E2",
+      "slotIndex": 2,
+      "slotName": "S2 · Motor Ponte & Reconstrucao",
+      "protectionMode": "INTERNAL_LOCKED",
+      "mode": "INTERNAL_LOCKED",
+      "actuation": "CONJUNTO",
+      "kitTag": null,
+      "kit": null,
+      "version": 1,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "publicKeyJwk": {
+        "crv": "P-256",
+        "ext": true,
+        "key_ops": [
+          "verify"
+        ],
+        "kty": "EC",
+        "x": "i4oIIh-89awOD8W-t5_E-TCf3HRz44XgLFp-GM0sa_w",
+        "y": "iVe2248m8W1Zsr86UaxiYfIuR6oM8cvEQxW0YLjND-M"
+      },
+      "signatureECDSA": "+rUpC9a+KV28gFta00IQfGCGHiEw+yEDErpBLrN/Dy8OXMO2ekoXdBJQmvr2L/mEAlgN2LHOE073GcTAHxfO3Q==",
+      "serial": "FTB-FOTONBIT-E2B1S2-V1-EC5A",
+      "updatedAt": "2026-12-26T06:54:35.061Z"
     }
   ],
   "publishedChips": [
@@ -291,7 +325,7 @@
         "x": "i4oIIh-89awOD8W-t5_E-TCf3HRz44XgLFp-GM0sa_w",
         "y": "iVe2248m8W1Zsr86UaxiYfIuR6oM8cvEQxW0YLjND-M"
       },
-      "signatureECDSA": "ZEyJ9ifQLL+BWcrQyHvBZrLaZl41l8qzKnlJIVk8V8qq6Zkegc3E7fhyODANj816HjauCG9IoZmODAi997TAVQ==",
+      "signatureECDSA": "G5XqibCQN+xoCPXlI4efA/3UZGAs6VL5Rx+9XL3zsny3nh6mpuQL8UkOt8tE6plHi9rvncbMos66qLVSplByUA==",
       "serial": "FTB-FOTONBIT-E1B1S1-V2-5216",
       "updatedAt": "2026-12-26T06:52:22.773Z"
     },
@@ -325,7 +359,7 @@
         "x": "i4oIIh-89awOD8W-t5_E-TCf3HRz44XgLFp-GM0sa_w",
         "y": "iVe2248m8W1Zsr86UaxiYfIuR6oM8cvEQxW0YLjND-M"
       },
-      "signatureECDSA": "UuPJqtfGKwcnsnNgHmbmFNwM2kb0WmXKhAqs+p9ZEwEuStcdnob6RR4d2fKHJKc6utcvo4o7Df5OkfNj5vlxwQ==",
+      "signatureECDSA": "fCWwu5NLJgbeWgHEqb1sKYAf8Q/JA/5khP0AreRcwwsas+Z2o/tfAOOIihdS/qGWSykILlC+CoFmsFrriXkt8A==",
       "serial": "FTB-FOTONBIT-E1B1S2-V2-E890",
       "updatedAt": "2026-12-26T06:52:57.880Z"
     },
@@ -359,7 +393,7 @@
         "x": "i4oIIh-89awOD8W-t5_E-TCf3HRz44XgLFp-GM0sa_w",
         "y": "iVe2248m8W1Zsr86UaxiYfIuR6oM8cvEQxW0YLjND-M"
       },
-      "signatureECDSA": "0SS3APyTaJyKwtdQHaZWNLEfwJuGrNB4BVNxKVJErxSvji4/lEj2Wy/W0X+/JjkRZz0HjYHlWsEWBbUdbgnCDQ==",
+      "signatureECDSA": "RIv7L4OsX66dRuvJoxgSHvOo+flGkzcta8h7dXXfcrIuNVk4QstUyEmEy7zQJB64ACGSVC9vqFYE1yow3XdxnA==",
       "serial": "FTB-FOTONBIT-E1B1S3-V2-34E4",
       "updatedAt": "2026-12-26T06:53:30.103Z"
     },
@@ -393,7 +427,7 @@
         "x": "i4oIIh-89awOD8W-t5_E-TCf3HRz44XgLFp-GM0sa_w",
         "y": "iVe2248m8W1Zsr86UaxiYfIuR6oM8cvEQxW0YLjND-M"
       },
-      "signatureECDSA": "nNbDVKjOj04DhLgihzOYoarJzqGLqNwNQBJCRMbBAH1RC1+aLrrapnfdUyYs4ITRyhRL+4bFGpBwxXVGIHTW4Q==",
+      "signatureECDSA": "8V3YKex59VVr6Q7scd+etsryiPRdmAOTPLQkNxhODf/X68mvzoCAIWH8DlJSPqckbPb3kh5HoFw6HQZ0+4CYXw==",
       "serial": "FTB-FOTONBIT-E1B1S4-V2-78B0",
       "updatedAt": "2026-12-26T06:53:58.175Z"
     },
@@ -427,9 +461,43 @@
         "x": "i4oIIh-89awOD8W-t5_E-TCf3HRz44XgLFp-GM0sa_w",
         "y": "iVe2248m8W1Zsr86UaxiYfIuR6oM8cvEQxW0YLjND-M"
       },
-      "signatureECDSA": "obYoYfCufZnf7jDF+EbCJckLIL7H76ZTMNvt9xZs7ruNrFpbWRCUwTxoj4TvSjamS2GhVrr46OyxsRr6L+JC0w==",
+      "signatureECDSA": "jTVTEZdk9QLu5xU2zlfuZhe7DUVJOjur1K+hcZz0MZKaz8v00qWjziCCPFwPmRzQYHd+/6QuSKI0O3MruWyLNw==",
       "serial": "FTB-FOTONBIT-E2B1S1-V2-648D",
       "updatedAt": "2026-12-26T06:54:29.811Z"
+    },
+    {
+      "id": "chip_my42dr1x_21f1ec5a",
+      "pngFileName": "s2_motor_ponte_reconstrucao_chip_my42dr1x_21f1ec5a.png",
+      "pngUrl": "https://raw.githubusercontent.com/fotonbit-bridge/foton-bit-bridge/main/foton_bit_foundry/cartridges/s2_motor_ponte_reconstrucao_chip_my42dr1x_21f1ec5a.png",
+      "chipName": "Chip 01",
+      "name": "Chip 01",
+      "appSlug": "foton_bit_foundry",
+      "stationIndex": 2,
+      "stationName": "Estacao 2 · Cofre & Distribuicao",
+      "busIndex": 1,
+      "busName": "Barramento 01-E2",
+      "slotIndex": 2,
+      "slotName": "S2 · Motor Ponte & Reconstrucao",
+      "protectionMode": "INTERNAL_LOCKED",
+      "mode": "INTERNAL_LOCKED",
+      "actuation": "CONJUNTO",
+      "kitTag": null,
+      "kit": null,
+      "version": 1,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "publicKeyJwk": {
+        "crv": "P-256",
+        "ext": true,
+        "key_ops": [
+          "verify"
+        ],
+        "kty": "EC",
+        "x": "i4oIIh-89awOD8W-t5_E-TCf3HRz44XgLFp-GM0sa_w",
+        "y": "iVe2248m8W1Zsr86UaxiYfIuR6oM8cvEQxW0YLjND-M"
+      },
+      "signatureECDSA": "+rUpC9a+KV28gFta00IQfGCGHiEw+yEDErpBLrN/Dy8OXMO2ekoXdBJQmvr2L/mEAlgN2LHOE073GcTAHxfO3Q==",
+      "serial": "FTB-FOTONBIT-E2B1S2-V1-EC5A",
+      "updatedAt": "2026-12-26T06:54:35.061Z"
     }
   ]
 }
