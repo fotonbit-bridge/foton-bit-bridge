@@ -3,7 +3,7 @@
   "foundryId": "FTB-FNDRY-E89FC1629016",
   "appSlug": "foton_bit_foundry",
   "appName": "Foton Bit Foundry",
-  "updatedAt": "2026-12-26T05:07:38.389Z",
+  "updatedAt": "2026-12-26T05:10:08.086Z",
   "chips": [
     {
       "id": "chip_f275c359f7",
@@ -47,14 +47,14 @@
       "protectionMode": "INTERNAL_LOCKED",
       "actuation": "CONJUNTO",
       "kitTag": "KIT_FOUNDRY_CORE",
-      "version": 4,
-      "sha256": "f019b940a55ff2e59362a69cce365385b2add342db30cdca290ddb48e31b2553"
+      "version": 5,
+      "sha256": "0054e58d34f212ac171d3011c3871d30c52a4cc1e12d8ae96044a46606ae3c9c"
     },
     {
       "id": "chip_138a7b3d08",
       "pngFileName": "e1_s4_painel_forja_disco_rgb_chip_138a7b3d08.png",
       "pngUrl": "https://raw.githubusercontent.com/fotonbit-bridge/foton-bit-bridge/main/foton_bit_foundry/cartridges/e1_s4_painel_forja_disco_rgb_chip_138a7b3d08.png",
-      "chipName": "Genesis S4 · Display Executivo da Linha de Produção",
+      "chipName": "Foundry E1-S4 · Painel Forja & Disco RGB (Sem Palco 2D/3D)",
       "stationIndex": 1,
       "stationName": "Estação 1 · Engenharia & Emissão",
       "slotIndex": 4,
@@ -62,8 +62,8 @@
       "protectionMode": "INTERNAL_LOCKED",
       "actuation": "CONJUNTO",
       "kitTag": "KIT_FOUNDRY_GENESIS",
-      "version": 4,
-      "sha256": "701731ae06bbe3e198c505cb4e36b2f01b6840c234a126bb94b70109fe5960b4"
+      "version": 5,
+      "sha256": "34111ef1b323e79f2b9e06cc6ca6180925c2f50dce70f204ae5baefa3deae9a4"
     },
     {
       "id": "chip_e9b85ad0c3",
@@ -169,14 +169,14 @@
       "protectionMode": "INTERNAL_LOCKED",
       "actuation": "CONJUNTO",
       "kitTag": "KIT_FOUNDRY_CORE",
-      "version": 4,
-      "sha256": "f019b940a55ff2e59362a69cce365385b2add342db30cdca290ddb48e31b2553"
+      "version": 5,
+      "sha256": "0054e58d34f212ac171d3011c3871d30c52a4cc1e12d8ae96044a46606ae3c9c"
     },
     {
       "id": "chip_138a7b3d08",
       "pngFileName": "e1_s4_painel_forja_disco_rgb_chip_138a7b3d08.png",
       "pngUrl": "https://raw.githubusercontent.com/fotonbit-bridge/foton-bit-bridge/main/foton_bit_foundry/cartridges/e1_s4_painel_forja_disco_rgb_chip_138a7b3d08.png",
-      "chipName": "Genesis S4 · Display Executivo da Linha de Produção",
+      "chipName": "Foundry E1-S4 · Painel Forja & Disco RGB (Sem Palco 2D/3D)",
       "stationIndex": 1,
       "stationName": "Estação 1 · Engenharia & Emissão",
       "slotIndex": 4,
@@ -184,8 +184,8 @@
       "protectionMode": "INTERNAL_LOCKED",
       "actuation": "CONJUNTO",
       "kitTag": "KIT_FOUNDRY_GENESIS",
-      "version": 4,
-      "sha256": "701731ae06bbe3e198c505cb4e36b2f01b6840c234a126bb94b70109fe5960b4"
+      "version": 5,
+      "sha256": "34111ef1b323e79f2b9e06cc6ca6180925c2f50dce70f204ae5baefa3deae9a4"
     },
     {
       "id": "chip_e9b85ad0c3",
